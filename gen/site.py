@@ -271,7 +271,7 @@ def page(title, body, depth=0, active="", hero="", extra_head="", extra_js="", d
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} - TMUA Practice</title><meta name="description" content="{esc(desc or 'TMUA practice: questions by topic, mock papers, past papers and revision notes written to the TMUA specification.')}">
-{KATEX}<style>{CSS}</style>{extra_head}</head>
+{KATEX}<style>{CSS}</style>{extra_head}<script src="/StanleyStudyingSection/account.js" defer></script></head>
 <body><header class="top"><div class="wrap"><a class="brand" href="{r}index.html"><span class="sig">&Sigma;</span> TMUA Practice</a>
 <nav>{nav}<a href="{r}search.html" title="Search">&#128269;</a><button class="icon-btn" id="themeBtn">&#9790; Dark</button></nav></div></header>
 {hero}
