@@ -29,7 +29,13 @@ def load_bank():
     for m in pkgutil.iter_modules(bank.__path__):
         mod = importlib.import_module(f"bank.{m.name}")
         questions += getattr(mod, "QUESTIONS", [])
-        notes.update(getattr(mod, "NOTES", {}))
+        for slug, n in getattr(mod, "NOTES", {}).items():
+            if slug in notes:                     # later files (notes_x_*) extend a topic's notes
+                old = notes[slug]
+                for k in ("sections", "key", "traps", "worked"):
+                    old[k] = old.get(k, []) + n.get(k, [])
+            else:
+                notes[slug] = n
         facts += getattr(mod, "FACTS", [])
         sols.update(getattr(mod, "SOLUTIONS", {}))
     # Section 2 is Paper 2 only, so its questions are Paper 2 style whatever the bank file says.
