@@ -101,3 +101,28 @@ III. $P(A \text{ or } B) = 0.8$""", ROMAN3, "F",
       ["$0.3$", "$0.7$", "$0.42$", "$0.12$", "$0.58$", "$0.1$"], "A",
       r"$P(A \text{ or } B) = 0.7$, so neither $= 0.3$.", diff=1),
 ]
+
+# ---------------- top-up (added 2026-12-10) ----------------
+QUESTIONS += [
+    Q("STA-31", S, "M6.3", r"Five positive integers have mean $6$, median $5$ and a unique mode of $3$. What is the largest possible value of the largest of the five integers?",
+      ["$11$", "$12$", "$13$", "$14$", "$16$", "$19$"], "C",
+      r"The total is $30$. The mode $3$ must appear at least twice and below the median, so the numbers are $3, 3, 5, d, e$ with $d + e = 19$. $d = 5$ would make $5$ a second mode, so $d \geq 6$; then $e \leq 13$.", diff=2),
+    Q("STA-32", S, "M6.3", r"In a class, $10$ students have a mean mark of $60$ and the other $15$ students have a mean mark of $70$. What is the mean mark of the whole class?",
+      ["$64$", "$65$", "$66$", "$67.5$", "$68$"], "C",
+      r"Totals: $600 + 1050 = 1650$ for $25$ students, so the mean is $66$.", diff=1),
+    Q("STA-33", S, "M6.3", r"A data set has mean $20$ and standard deviation $4$. Each value $x$ is replaced by $50 - 2x$. What are the new mean and standard deviation?",
+      [r"mean $10$, standard deviation $8$", r"mean $10$, standard deviation $-8$", r"mean $-10$, standard deviation $8$", r"mean $10$, standard deviation $42$", r"mean $30$, standard deviation $8$"], "A",
+      r"The mean follows the transformation: $50 - 2(20) = 10$. The spread is scaled by $|-2| = 2$ and unaffected by adding $50$, so the standard deviation is $8$.", diff=2),
+    Q("PRO-31", P, "M7.4", r"A bag contains $4$ red and $6$ blue counters. Two counters are taken at random without replacement. What is the probability that they are different colours?",
+      [r"$\frac{8}{15}$", r"$\frac{12}{25}$", r"$\frac{4}{15}$", r"$\frac{24}{50}$", r"$\frac{7}{15}$"], "A",
+      r"$P(RB) + P(BR) = \frac{4}{10}\cdot\frac{6}{9} + \frac{6}{10}\cdot\frac{4}{9} = \frac{48}{90} = \frac{8}{15}$.", diff=1),
+    Q("PRO-32", P, "M7.6", r"""Events $A$ and $B$ have $P(A) = 0.5$, $P(B) = 0.4$ and $P(A \cup B) = 0.7$. Which of the following is/are true?
+
+I. $A$ and $B$ are independent.
+II. $A$ and $B$ are mutually exclusive.
+III. $P(A \mid B) = 0.5$""", ROMAN3, "F",
+      r"$P(A \cap B) = 0.5 + 0.4 - 0.7 = 0.2 = P(A)P(B)$, so I is true. $P(A \cap B) \neq 0$, so II is false. $P(A \mid B) = \frac{0.2}{0.4} = 0.5$, so III is true.", paper=2, tags=("roman",), diff=2),
+    Q("PRO-33", P, "M7.3", r"Two fair six-sided dice are rolled. What is the probability that the total is a prime number?",
+      [r"$\frac{1}{3}$", r"$\frac{5}{12}$", r"$\frac{7}{18}$", r"$\frac{1}{2}$", r"$\frac{4}{9}$"], "B",
+      r"Prime totals $2, 3, 5, 7, 11$ occur in $1 + 2 + 4 + 6 + 2 = 15$ of the $36$ outcomes: $\frac{15}{36} = \frac{5}{12}$.", diff=1),
+]
