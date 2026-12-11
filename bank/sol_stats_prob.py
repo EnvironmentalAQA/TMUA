@@ -340,3 +340,61 @@ SOLUTIONS = {
     takeaway=r"Neither $= 1 - P(A \cup B)$; and for mutually exclusive events $P(A\cup B)$ is just the sum."),
 
 }
+
+# ---------------- top-up (added 2026-12-10) ----------------
+SOLUTIONS.update({
+"STA-31": Sol(
+    idea=r"To make one value as **large** as possible, make every other value as **small** as the conditions allow.",
+    steps=[
+        (r"The total is $5 \times 6 = 30$ and the middle value is $5$.", r"Mean gives the total; median is the third of five ordered values."),
+        (r"The unique mode $3$ must appear at least twice, and it must be below the median, so the two smallest values are $3, 3$.", r"Two copies is the fewest that makes $3$ a mode."),
+        (r"So $d + e = 30 - 3 - 3 - 5 = 19$ with $5 \leq d \leq e$.", r"These are the fourth and fifth values."),
+        (r"$d = 5$ would give two $5$s, tying with the two $3$s, so $d \geq 6$; $d = e$ would also tie. Take $d = 6$, giving $e = 13$.", r"Smallest allowed $d$ maximises $e$."),
+    ],
+    pitfalls=[r"Taking $d = 5$ to get $e = 14$ - the mode is then no longer unique.", r"Ignoring the mode altogether and answering $19$."],
+    takeaway=r"Maximise one value by minimising the others, checking every condition (especially 'unique')."),
+"STA-32": Sol(
+    idea=r"A combined mean is a **weighted** mean: work with totals, not with the two means.",
+    steps=[
+        (r"Totals: $10 \times 60 = 600$ and $15 \times 70 = 1050$.", r"mean $\times$ count = total."),
+        (r"Combined mean $= \dfrac{1650}{25} = 66$.", r"Total of everything over number of everything."),
+    ],
+    pitfalls=[r"Averaging the two means to get $65$ - this ignores that the groups are different sizes."],
+    takeaway=r"Never average averages of unequal groups; add the totals."),
+"STA-33": Sol(
+    idea=r"Linear coding: adding a constant moves the mean but not the spread; multiplying scales both (spread by the absolute value).",
+    steps=[
+        (r"New mean $= 50 - 2 \times 20 = 10$.", r"The mean is transformed exactly like each value."),
+        (r"New standard deviation $= |-2| \times 4 = 8$.", r"Standard deviation measures spread, which is unaffected by $+50$ and multiplied by $2$ (never negative)."),
+    ],
+    pitfalls=[r"Giving a negative standard deviation.", r"Applying the $+50$ to the standard deviation as well."],
+    takeaway=r"For $y = a + bx$: mean $a + b\bar{x}$, standard deviation $|b|\sigma$."),
+"PRO-31": Sol(
+    idea=r"'Different colours' can happen in two orders; add the probabilities of both branches.",
+    steps=[
+        (r"$P(\text{red then blue}) = \frac{4}{10} \times \frac{6}{9} = \frac{24}{90}$.", r"Without replacement, the second draw is out of $9$."),
+        (r"$P(\text{blue then red}) = \frac{6}{10} \times \frac{4}{9} = \frac{24}{90}$.", r"The other order."),
+        (r"Total $= \frac{48}{90} = \frac{8}{15}$.", r"The two cases are mutually exclusive, so add."),
+    ],
+    pitfalls=[r"Using replacement: $2 \times \frac{4}{10} \times \frac{6}{10} = \frac{12}{25}$.", r"Counting only one order: $\frac{4}{15}$."],
+    takeaway=r"List the orders in which an unordered event can happen, then add."),
+"PRO-32": Sol(
+    idea=r"Find $P(A \cap B)$ from the addition rule; then independence, exclusivity and conditional probability all follow from it.",
+    steps=[
+        (r"$P(A \cap B) = P(A) + P(B) - P(A \cup B) = 0.2$.", r"Addition rule rearranged."),
+        (r"$P(A)P(B) = 0.2$, equal to $P(A \cap B)$, so $A$ and $B$ are independent: I true.", r"Definition of independence."),
+        (r"$P(A \cap B) \neq 0$, so they are not mutually exclusive: II false.", r"Mutually exclusive means they cannot both happen."),
+        (r"$P(A \mid B) = \frac{0.2}{0.4} = 0.5$: III true. Answer: I and III only.", r"Consistent with independence, since $P(A \mid B) = P(A)$."),
+    ],
+    pitfalls=[r"Confusing 'independent' with 'mutually exclusive' - independent events with non-zero probabilities can never be mutually exclusive."],
+    takeaway=r"Get $P(A \cap B)$ first; it answers every follow-up question."),
+"PRO-33": Sol(
+    idea=r"With two dice, count outcomes in the $6 \times 6$ grid of equally likely results.",
+    steps=[
+        (r"Possible prime totals: $2, 3, 5, 7, 11$.", r"Totals run from $2$ to $12$."),
+        (r"Ways: $2$ (1), $3$ (2), $5$ (4), $7$ (6), $11$ (2): $15$ in total.", r"Count ordered pairs, e.g. $5 = 1+4, 2+3, 3+2, 4+1$."),
+        (r"Probability $= \frac{15}{36} = \frac{5}{12}$.", r"Each ordered pair has probability $\frac{1}{36}$."),
+    ],
+    pitfalls=[r"Forgetting $2$ is prime.", r"Counting unordered pairs, which are not equally likely."],
+    takeaway=r"Use ordered outcomes so that every case is equally likely."),
+})
