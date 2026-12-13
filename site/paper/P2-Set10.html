@@ -3,6 +3,7 @@
 <title>Paper 2 Set 10 - TMUA Practice</title><meta name="description" content="TMUA practice: questions by topic, mock papers, past papers and revision notes written to the TMUA specification.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script><style>
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:wght@400;600;700&display=swap');  /* subject fonts */
 :root{--navy:#14213d;--ink:#1b2432;--teal:#0b7a75;--teal-dark:#075e5a;--teal-light:#dff3f1;--gold:#e0a91a;--gold-light:#fff3d1;--paper:#f6f5f0;--paper-dark:#ebe9e1;--stone:#5f6b7a;--line:#d9d6cc;
 --p1:#2a5d8f;--p1-light:#e1ecf7;--p2:#7a3e9d;--p2-light:#eee3f5;--card:#fff;--head:#14213d;--sol-bg:#eef7f6;--sol-line:#c6e3df;--note-bg:#fff8e6;--note-line:#ecd9a3;--input:#fff;
 --ok:#2e8b57;--warn:#d9a441;--bad:#c0554a;--ok-light:#e3f3e8;--bad-light:#f9e3e0}
@@ -153,6 +154,47 @@ table.grades{border-collapse:collapse;font-size:.88rem;background:var(--card);bo
 body{background:#fff;color:#000;font-size:12pt}.hero{background:#fff!important;color:#000;padding:10px 0}.hero p,.hero h1{color:#000}.hero:before{display:none}
 .q{break-inside:avoid;box-shadow:none;border:1px solid #999;page-break-inside:avoid}details.sol{display:none}body.print-sol details.sol{display:block;background:#f3f3f3}body.print-sol details.sol summary{display:none}
 ol.opts li{background:#fff;border-color:#bbb}a{color:#000;text-decoration:none}}
+/* subject-worlds start */
+/* Subject worlds: TMUA (Spectral / Source Sans 3, sigma motif) */
+:root{--tile:#8a4fb0;--display:'Spectral',Georgia,serif;--body:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;--r:8px;
+  --paper:color-mix(in oklab,#8a4fb0 5%,#faf9f6);--card:#fff;--ink:color-mix(in oklab,#8a4fb0 18%,#14161c);--line:color-mix(in oklab,#8a4fb0 16%,#e4e2dc);--soft:color-mix(in oklab,#8a4fb0 8%,#f4f2ee);
+  --accent:color-mix(in oklab,#8a4fb0 88%,#000);--accent-2:color-mix(in oklab,#8a4fb0 70%,#000);--accent-soft:color-mix(in oklab,#8a4fb0 10%,#fff);--ms:color-mix(in oklab,#8a4fb0 7%,#fff);--ms-line:color-mix(in oklab,#8a4fb0 22%,#fff);
+  --hero-bg:color-mix(in oklab,#8a4fb0 26%,#06070b);--navy:var(--hero-bg)}
+[data-theme=dark]{--paper:color-mix(in oklab,#8a4fb0 7%,#0b0d12);--card:color-mix(in oklab,#8a4fb0 9%,#13161d);--ink:#e8eaf0;--line:color-mix(in oklab,#8a4fb0 22%,#232835);--soft:color-mix(in oklab,#8a4fb0 10%,#181b24);--input:color-mix(in oklab,#8a4fb0 6%,#0f1118);
+  --accent:color-mix(in oklab,#8a4fb0 55%,#fff);--accent-2:color-mix(in oklab,#8a4fb0 40%,#fff);--accent-soft:color-mix(in oklab,#8a4fb0 18%,#121418);--ms:color-mix(in oklab,#8a4fb0 14%,#121418);--ms-line:color-mix(in oklab,#8a4fb0 30%,#232835)}
+body{font-family:var(--body);font-size:16px;background:var(--paper)}
+h1,h2,h3,.brand,.num{font-family:var(--display);font-weight:700;letter-spacing:-.01em}
+header.top{background:var(--hero-bg);border-bottom:3px solid #8a4fb0}
+header.top .wrap{padding-top:8px;padding-bottom:8px}
+.brand{position:relative;gap:12px}
+.brand svg{display:block;box-sizing:border-box;width:38px;height:38px;padding:8px;border-radius:8px;color:#fff;flex:none;background:#8a4fb0;box-shadow:0 6px 16px -8px #8a4fb0;transition:transform .22s}
+.brand:hover svg{transform:rotate(-6deg) scale(1.06)}
+nav.main a{color:color-mix(in oklab,#fff 80%,#8a4fb0);border-radius:8px;transition:background-color .15s,color .15s}
+nav.main a:hover{background:rgba(255,255,255,.09);color:#fff}
+nav.main a.on{background:#8a4fb0;color:#fff;box-shadow:none}
+.tbtn{border-radius:8px}
+.hero{background:var(--hero-bg);color:#fff;border-bottom:0}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2290%22 height=%2290%22%3E%3Ctext x=%2210%22 y=%2240%22 font-family=%22Georgia,serif%22 font-size=%2230%22 fill=%22%23fff%22%3E%26%23931%3B%3C/text%3E%3Ctext x=%2256%22 y=%2284%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2224%22 fill=%22%23fff%22%3Ex%3C/text%3E%3C/svg%3E");opacity:0.22;-webkit-mask:linear-gradient(100deg,transparent 18%,#000 72%);mask:linear-gradient(100deg,transparent 18%,#000 72%)}
+.hero:after{content:"";position:absolute;right:4%;left:auto;top:50%;width:220px;height:220px;transform:translateY(-50%) rotate(-8deg);background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%238a4fb0%22 stroke-width=%22.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M18 6V3.8H5.8l6.4 8.2-6.4 8.2H18V18%22/%3E%3C/svg%3E") center/contain no-repeat;opacity:1}
+.hero.small:after{width:150px;height:150px;opacity:.9}
+.hero .wrap{position:relative;z-index:1}
+.hero .wrap>h1,.hero .wrap>p,.hero .crumbs{max-width:min(760px,calc(100% - 240px))}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.06}.hero.small h1{font-size:clamp(1.5rem,3.6vw,2.1rem)}
+.hero p{color:color-mix(in oklab,#fff 82%,#8a4fb0)}.crumbs{color:color-mix(in oklab,#fff 65%,#8a4fb0)}.crumbs a{color:#fff}
+.pill{border-radius:8px;border-color:color-mix(in oklab,#8a4fb0 60%,transparent);background:color-mix(in oklab,#8a4fb0 24%,transparent);color:#fff}
+h2.sec:before{content:"";width:10px;height:10px;border-radius:5px;background:#8a4fb0;flex:none}
+.card,a.trow,.q,.filters,table.list,.essay{border-radius:8px}
+a.trow{transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s,border-color .2s}
+a.trow:hover,a.trow:focus-visible{transform:translateY(-2px);border-color:color-mix(in oklab,var(--mc,#8a4fb0) 60%,var(--line));box-shadow:0 12px 28px -16px color-mix(in oklab,var(--mc,#8a4fb0) 80%,transparent)}
+.modhead .tag{border-radius:8px;background:var(--mc);color:#fff}
+.btn{border-radius:8px;transition:transform .15s,background-color .15s}.btn:hover{transform:translateY(-1px)}
+[data-theme=dark] .btn:not(.ghost){color:#0b0d14!important}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:760px){.hero:after{width:120px;height:120px;right:-10px;opacity:.35}.hero .wrap>h1,.hero .wrap>p,.hero .crumbs{max-width:none}.hero:before{opacity:0.13}}
+@media (prefers-reduced-motion:reduce){a.trow,.btn,.brand svg{transition:none}a.trow:hover,.btn:hover,.brand:hover svg{transform:none}}
+.hero h1,.modhead h2{font-style:italic}
+header.top nav a{color:color-mix(in oklab,#fff 82%,#8a4fb0)}header.top nav a:hover,header.top nav a.on{border-color:#8a4fb0;color:#fff}.hero.p1,.hero.p2{background:var(--hero-bg)}.brand{color:#fff}.brand .sig{display:none}main h2,main h3,.q .qh .num{color:inherit}
+/* subject-worlds end */
 </style><script src="../qdata.js"></script><script src="/StanleyStudyingSection/account.js" defer></script></head>
 <body><header class="top"><div class="wrap"><a class="brand" href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6V3.8H5.8l6.4 8.2-6.4 8.2H18V18"/></svg> TMUA Practice</a>
 <nav><a href="../index.html" class="">Home</a><a href="../topics.html" class="">Topics</a><a href="../notes.html" class="">Notes</a><a href="../solutions.html" class="">Solutions</a><a href="../papers.html" class="on">Mock papers</a><a href="../official.html" class="">Past papers</a><a href="../practice.html" class="">Practice</a><a href="../planner.html" class="">Planner</a><a href="../search.html" title="Search">&#128269;</a><button class="icon-btn" id="themeBtn">&#9790; Dark</button></nav></div></header>
