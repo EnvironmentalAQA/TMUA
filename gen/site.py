@@ -32,7 +32,7 @@ a{color:var(--teal-dark)}code{background:var(--paper-dark);padding:1px 5px;borde
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 header.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 12px rgba(0,0,0,.18)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;min-height:62px}
-header.top a{color:#fff;text-decoration:none}.brand{font-size:1.25rem;display:flex;align-items:center;gap:10px}.brand .sig{font-family:'Times New Roman',serif;font-style:italic;background:var(--gold);color:#14213d;border-radius:8px;padding:0 8px;font-size:1.1rem}
+header.top a{color:#fff;text-decoration:none}.brand{font-size:1.25rem;display:flex;align-items:center;gap:10px}.brand svg{display:block;box-sizing:border-box;width:38px;height:38px;padding:8px;border-radius:10px;color:#fff;flex:none;background:linear-gradient(145deg,color-mix(in oklab,#8a4fb0 82%,#fff),#8a4fb0 55%,color-mix(in oklab,#8a4fb0 75%,#000));box-shadow:inset 0 1px 0 rgba(255,255,255,.25),inset 0 -2px 0 rgba(0,0,0,.2),0 6px 16px -8px #8a4fb0;transition:transform .22s}.brand:hover svg{transform:rotate(-6deg) scale(1.06)}@media (prefers-reduced-motion:reduce){.brand svg{transition:none}.brand:hover svg{transform:none}}
 header.top nav{display:flex;align-items:center;flex-wrap:wrap}header.top nav a{margin-left:16px;font-size:.94rem;opacity:.9;padding:6px 0;border-bottom:2px solid transparent}header.top nav a:hover,header.top nav a.on{opacity:1;border-color:var(--gold)}
 button.icon-btn{margin-left:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:.9rem;font-family:inherit}button.icon-btn:hover{background:rgba(255,255,255,.22)}
 .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#14213d 0%,#1f3a63 55%,#0b7a75 100%);color:#fff;padding:54px 0 48px}
@@ -265,14 +265,18 @@ def rel(depth):
     return "../" * depth
 
 
+LOGO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6V3.8H5.8l6.4 8.2-6.4 8.2H18V18"/></svg>'  # subject icon, shared with the Stanley Studying Section hub
+FAVICON = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%238a4fb0%22/%3E%3Cg transform=%22translate(4 4)%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M18 6V3.8H5.8l6.4 8.2-6.4 8.2H18V18%22/%3E%3C/g%3E%3C/svg%3E">'
+
+
 def page(title, body, depth=0, active="", hero="", extra_head="", extra_js="", desc=""):
     r = rel(depth)
     nav = "".join(f'<a href="{r}{h}" class="{"on" if h == active else ""}">{t}</a>' for h, t in NAV)
     return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8">{FAVICON}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} - TMUA Practice</title><meta name="description" content="{esc(desc or 'TMUA practice: questions by topic, mock papers, past papers and revision notes written to the TMUA specification.')}">
 {KATEX}<style>{CSS}</style>{extra_head}<script src="/StanleyStudyingSection/account.js" defer></script></head>
-<body><header class="top"><div class="wrap"><a class="brand" href="{r}index.html"><span class="sig">&Sigma;</span> TMUA Practice</a>
+<body><header class="top"><div class="wrap"><a class="brand" href="{r}index.html">{LOGO} TMUA Practice</a>
 <nav>{nav}<a href="{r}search.html" title="Search">&#128269;</a><button class="icon-btn" id="themeBtn">&#9790; Dark</button></nav></div></header>
 {hero}
 <main><div class="wrap">{body}</div></main>
