@@ -129,7 +129,7 @@ SOLUTIONS = {
         (r"Simplify: $5x + 5 = 180$, so $5x = 175$ and $x = 35$.",
          r"Combine like terms, then divide."),
     ],
-    pitfalls=[r"Setting the angles equal (treating them as alternate), which gives $x = 15$ - an offered option.",
+    pitfalls=[r"Setting the angles equal (treating them as alternate), which gives $x = -15$ and negative angles - a sign that the wrong rule was used.",
               r"Arithmetic: $10 - 5 = 5$, not $15$."],
     takeaway=r"With parallel lines: alternate equal, corresponding equal, co-interior sum to $180^\circ$."),
 

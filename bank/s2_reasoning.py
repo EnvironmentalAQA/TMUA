@@ -76,12 +76,12 @@ III. $N + m$ is a perfect cube.""", ROMAN3, "F",
       [r"$0.3$", r"$0.42$", r"$0.1$", r"$0.2$", r"$0.5$", r"it cannot be determined"], "A",
       r"$P(M \text{ or } P) = 1 = 0.7 + 0.6 - P(\text{both})$, so $P(\text{both}) = 0.3$.", diff=1),
 
-    Q("RSN-15", T, "Prf5", r"""A sequence of $10$ integers is such that the sum of any three consecutive terms is positive and the sum of any five consecutive terms is negative. Which of the following statements must be true?
+    Q("RSN-15", T, "Prf5", r"""A sequence of $10$ integers is such that the sum of any seven consecutive terms is positive and the sum of any five consecutive terms is negative. Which of the following statements must be true?
 
 I. The sum of all $10$ terms is negative.
 II. The sequence contains at least one negative term.
 III. The sequence contains at least one positive term.""", ROMAN3, "H",
-      r"Terms $1$-$5$ and $6$-$10$ are two blocks of five, each with negative sum (I). A five-block has negative sum, so some term is negative (II). A three-block has positive sum, so some term is positive (III).", tags=("roman",), diff=2),
+      r"Terms $1$-$5$ and $6$-$10$ are two blocks of five, each with negative sum (I). A five-block has negative sum, so some term is negative (II). A seven-block has positive sum, so some term is positive (III).", tags=("roman",), diff=2),
 
     Q("RSN-16", T, "Prf5", r"The sum of $5$ consecutive odd numbers is $S$. Which of the following is always a factor of $S$?",
       ["$5$", "$10$", "$15$", "$3$", "$4$", "$25$"], "A",
@@ -103,7 +103,7 @@ III. The sequence contains at least one positive term.""", ROMAN3, "H",
       [r"$n$ is prime", r"$n$ is a perfect square", r"$n$ is even", r"$n$ is odd", r"$n = 3$"], "A",
       r"A number with exactly $3$ divisors is the square of a prime; so $n^2 = p^2$ and $n = p$ is prime.", diff=2),
 
-    Q("RSN-21", T, "Prf5", r"""Seven consecutive integers are written down. Which of the following statements is/are true?
+    Q("RSN-21", T, "Prf5", r"""Seven consecutive integers are written down. Which of the following statements must be true?
 
 I. Their sum is divisible by $7$.
 II. Their product is divisible by $7$.

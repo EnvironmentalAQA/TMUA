@@ -57,7 +57,7 @@ QUESTIONS = [
       r"Inside the bracket: $a^{\frac12 + 1} b^{-2 - \frac12} = a^{\frac32} b^{-\frac52}$. Raise to the 4th power: $a^{6} b^{-10}$.", diff=1),
 
     Q("IND-14", T, "MM1.2", r"The number $\dfrac{\sqrt{50} + \sqrt{18}}{\sqrt{8}}$ is equal to",
-      ["$4$", r"$2\sqrt{2}$", r"$\dfrac{8}{\sqrt 2}$", r"$\sqrt{34}$", r"$4\sqrt{2}$", "$8$"], "A",
+      ["$4$", r"$2\sqrt{2}$", r"$\sqrt{8.5}$", r"$\sqrt{34}$", r"$4\sqrt{2}$", "$8$"], "A",
       r"$\sqrt{50} = 5\sqrt2$, $\sqrt{18} = 3\sqrt2$, $\sqrt8 = 2\sqrt2$. So $\dfrac{8\sqrt2}{2\sqrt2} = 4$.", diff=1),
 
     Q("IND-15", T, "MM1.1", r"Given that $2^{x} = 5$ and $2^{y} = 20$, find the value of $2^{2x - y}$.",
@@ -94,6 +94,6 @@ III. $\sqrt{a^2 + b^2} < a + b$""", ROMAN3, "F",
     Q("IND-22", T, "MM1.2", r"Which one of the following is the largest?",
       [r"$\sqrt{2} + \sqrt{7}$", r"$\sqrt{3} + \sqrt{6}$", r"$\sqrt{4} + \sqrt{5}$", r"$\sqrt{1} + \sqrt{8}$", r"$2\sqrt{4.5}$"], "E",
       r"Each option is $\sqrt a + \sqrt b$ with $a + b = 9$. Squaring gives $9 + 2\sqrt{ab}$, which is largest when the product $ab$ is largest, "
-      r"i.e. when $a$ and $b$ are as close as possible. Option E has $a = b = 4.5$ (product $20.25$), beating $4 \times 5 = 20$ for option C. "
-      r"Numerically: E $= \sqrt{18} \approx 4.243$, C $= 2 + \sqrt5 \approx 4.236$.", diff=2),
+      r"i.e. when $a$ and $b$ are as close as possible. $2\sqrt{4.5}$ has $a = b = 4.5$ (product $20.25$), beating $4 \times 5 = 20$ for $\sqrt4 + \sqrt5$. "
+      r"Numerically: $2\sqrt{4.5} = \sqrt{18} \approx 4.243$ and $\sqrt4 + \sqrt5 \approx 4.236$.", diff=2),
 ]

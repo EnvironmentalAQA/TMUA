@@ -14,7 +14,7 @@ SOLUTIONS = {
          r"Dividing subtracts indices: $7 - 2 = 5$, and $128 \div 4 = 32$."),
     ],
     pitfalls=[r"Forgetting to raise the $2$ to the 4th power gives $2x^{12}$ at step 1 and the answer $4x^5$.",
-              r"Subtracting instead of adding the $-5$ gives $x^{9}$ and the answer $32x^{9}$ - which is offered."],
+              r"Adding the $2$ in the last step instead of subtracting it gives $x^{7+2} = x^{9}$ and the answer $32x^{9}$ - which is offered."],
     takeaway=r"Handle the number part and the index part separately, and always distribute an outside power over everything in the bracket."),
 
 "IND-02": Sol(
@@ -41,8 +41,8 @@ SOLUTIONS = {
         (r"Equate the indices: $2x + 2 = 6x - 9$, so $4x = 11$ and $x = \frac{11}{4}$.",
          r"$2^u = 2^v$ forces $u = v$ because $2^x$ is a one-to-one function (it never takes the same value twice)."),
     ],
-    pitfalls=[r"Multiplying out as $3 \times 2x - 3$ instead of $3(2x - 3)$ loses the bracket and gives a different linear equation.",
-              r"Writing $8 = 2^4$ (a slip) gives $x = \frac{7}{2}$, which is offered."],
+    pitfalls=[r"Multiplying out as $3 \times 2x - 3$ instead of $3(2x - 3)$ loses the bracket: $2x + 2 = 6x - 3$ gives $x = \frac54$, which is offered.",
+              r"Writing $8 = 2^4$ (a slip) gives $2x + 2 = 8x - 12$ and $x = \frac73$. Check $2^3 = 8$ before you start."],
     takeaway=r"Whenever an equation has different bases, look for a common base first; comparing indices is then legitimate because exponentials are one-to-one."),
 
 "IND-04": Sol(
@@ -139,7 +139,7 @@ SOLUTIONS = {
         (r"Cancel $2^n$: the value is $\frac52$, independent of $n$.",
          r"$2^n \neq 0$ for every $n$, so cancelling is always valid here."),
     ],
-    pitfalls=[r"'Cancelling' the $n$'s in the indices, e.g. claiming $\frac{2^{n+2}}{2^{n+1}} = 2^{2}/2^{1}$ term by term across a sum - you cannot split a fraction over a sum in the denominator.",
+    pitfalls=[r"Adding the indices in the numerator: $2^{n+2} + 2^{n}$ is **not** $2^{2n+2}$. The index laws are for products; a sum has to be factorised.",
               r"Answering $2^n$ because the $n$ 'has to appear somewhere'."],
     takeaway=r"With unknown exponents, factor out the lowest power; the $n$ almost always cancels and the answer is a plain number."),
 
@@ -185,7 +185,7 @@ SOLUTIONS = {
         (r"Raise the bracket to the 4th power: $\left(a^{3/2}b^{-5/2}\right)^4 = a^{6}b^{-10}$.",
          r"$(a^m)^n = a^{mn}$ applies to each base separately: $\frac32 \times 4 = 6$ and $-\frac52 \times 4 = -10$."),
     ],
-    pitfalls=[r"Getting $a^{-1/2}$ at step 1 by subtracting the wrong way round, leading to $a^{-2}b^{10}$ - which is offered.",
+    pitfalls=[r"Mishandling the negative index, $\frac12 - 1$ instead of $\frac12 - (-1)$, which gives $a^{-1/2}$ and then $a^{-2}$.",
               r"Applying the power $4$ to only the first factor."],
     takeaway=r"Simplify inside the bracket to a single power of each base before applying the outer index."),
 
@@ -310,7 +310,7 @@ SOLUTIONS = {
          r"All the options are positive, so the largest option is the one with the largest square - and only the $ab$ term varies."),
         (r"With a fixed sum, $ab$ is largest when $a$ and $b$ are closest together. The closest pair here is $a = b = 4.5$, giving $ab = 20.25$, beating $4 \times 5 = 20$.",
          r"This is the standard 'fixed perimeter, maximum area' fact; it decides the question without any decimals."),
-        (r"So $2\sqrt{4.5} = \sqrt{18} \approx 4.243$ is the largest (option C, $2 + \sqrt5 \approx 4.236$, is a close second).",
+        (r"So $2\sqrt{4.5} = \sqrt{18} \approx 4.243$ is the largest ($\sqrt4 + \sqrt5 \approx 4.236$ is a close second).",
          r"Worth a sanity check because the top two are so close."),
     ],
     pitfalls=[r"Estimating roots to one decimal place - $4.24$ versus $4.24$ does not separate the top two options.",

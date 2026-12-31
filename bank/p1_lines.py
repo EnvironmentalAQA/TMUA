@@ -25,7 +25,7 @@ QUESTIONS = [
       r"$4x + 6y = 9$ has gradient $-\frac23$; so does $2x + 3y = 1$.", diff=1),
 
     Q("LIN-06", T, "MM3.1", r"The perpendicular bisector of the line segment joining $(1, 5)$ and $(7, 1)$ has equation",
-      [r"$3x - 2y = 6$", r"$2x + 3y = 17$", r"$3x - 2y = 18$", r"$2x - 3y = -1$", r"$3x + 2y = 18$", r"$y = \frac32 x - 3$"], "A",
+      [r"$3x - 2y = 6$", r"$2x + 3y = 17$", r"$3x - 2y = 18$", r"$2x - 3y = -1$", r"$3x + 2y = 18$", r"$y = \frac32 x + 3$"], "A",
       r"Midpoint $(4, 3)$; gradient of segment $\frac{-4}{6} = -\frac23$, so the bisector has gradient $\frac32$: $y - 3 = \frac32(x - 4) \Rightarrow 2y - 6 = 3x - 12 \Rightarrow 3x - 2y = 6$.", diff=1),
 
     Q("LIN-07", T, "MM3.1", r"The line $ax + by = 12$ has $x$-intercept $3$ and $y$-intercept $-4$. Find $a - b$.",

@@ -15,7 +15,7 @@ SOLUTIONS = {
         (r"Evaluate at $x = 1$: $\frac65 - 10$. Subtract: $\left(\frac{192}{5} - 20\right) - \left(\frac65 - 10\right) = \frac{186}{5} - 10 = \frac{136}{5}$.",
          r"$\frac{192 - 6}{5} = \frac{186}{5}$, then $-20 + 10 = -10 = -\frac{50}{5}$."),
     ],
-    pitfalls=[r"Forgetting the lower limit entirely, giving $\frac{186}{5}$ - an offered option.",
+    pitfalls=[r"Dropping the $-20 + 10$ at the end, giving $\frac{186}{5}$ - an offered option. (Forgetting the lower limit entirely gives $\frac{92}{5}$.)",
               r"Dividing by $\frac52$ incorrectly: $\frac{3}{5/2} = \frac65$, not $\frac{15}{2}$."],
     takeaway=r"Split fractions into powers of $x$ before integrating; $4^{5/2} = 32$ type evaluations are worth doing slowly."),
 
@@ -80,7 +80,7 @@ SOLUTIONS = {
          r"$-\frac{(-1)^3}{3} = +\frac13$ - the double negative is the classic slip."),
     ],
     pitfalls=[r"Integrating (curve $-$ line) and giving $-\frac{32}{3}$, or taking the magnitude of the wrong piece.",
-              r"Sign error at the lower limit, giving $\frac{16}{3}$ or $\frac{28}{3}$."],
+              r"Sign error at the lower limit: its value is $1 - 3 + \frac13 = -\frac53$, and writing $-\frac13$ instead of $+\frac13$ gives $\frac{34}{3}$."],
     takeaway=r"Area between curves $= \int(\text{upper} - \text{lower})$ between intersections; check which is upper with one test value."),
 
 "INT-06": Sol(
@@ -231,7 +231,7 @@ SOLUTIONS = {
         (r"Solve $\frac43 k^{3/2} = \frac{32}{3}$: $k^{3/2} = 8$, so $k = 8^{2/3} = 4$.",
          r"Undo the $\frac32$ power by raising to the $\frac23$: $8^{2/3} = (\sqrt[3]8)^2 = 4$."),
     ],
-    pitfalls=[r"Solving $k^{3/2} = 8$ as $k = 8^{3/2} = 22.6$ or $k = \sqrt8$ - both offered in spirit.",
+    pitfalls=[r"Solving $k^{3/2} = 8$ as $k = 8^{3/2} \approx 22.6$, or as $k = \sqrt8$ - an offered option.",
               r"Forgetting to double after using symmetry."],
     takeaway=r"Use even symmetry to halve the integration; undo a $\frac32$ power by raising to $\frac23$."),
 

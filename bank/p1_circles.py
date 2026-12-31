@@ -33,7 +33,7 @@ QUESTIONS = [
       r"Opposite angles of a cyclic quadrilateral sum to $180^\circ$: $4x + 40 = 180$, $x = 35^\circ$.", diff=1),
 
     Q("CIR-08", T, "MM3.3", r"A chord of a circle of radius $13$ is at perpendicular distance $5$ from the centre. Find the length of the chord.",
-      ["$24$", "$12$", "$18$", "$26$", "$10$", r"$\sqrt{144}$"], "A",
+      ["$24$", "$12$", "$18$", "$26$", "$10$", r"$\sqrt{194}$"], "A",
       r"The perpendicular from the centre bisects the chord: half-length $= \sqrt{13^2 - 5^2} = 12$, so the chord is $24$.", diff=1),
 
     Q("CIR-09", T, "MM3.2", r"Find the length of the tangent from the point $(7, 1)$ to the circle $x^2 + y^2 - 2x - 4y - 4 = 0$.",

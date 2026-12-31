@@ -67,8 +67,8 @@ III. $p(x) > 0$ for all $x > 3$.""", ROMAN3, "H",
       ["$3$", "$-3$", "$5$", "$-5$", "$7$", "$-7$"], "A",
       r"$p(1) = 1 + a + b + c$, and $p(1) = (1-2)(1+1)(1-3) = (-1)(2)(-2) = 4$. So $a + b + c = 3$. (Directly: $(x-2)(x+1)(x-3) = x^3 - 4x^2 + x + 6$.)", diff=1),
 
-    Q("POL-16", T, "MM1.6", r"For which value of $k$ does $x^2 - x + k$ divide exactly into $x^3 - 2x^2 + 3x - 4$? (Assume such a value exists.)",
-      ["$2$", "$-2$", "$4$", "$1$", "$3$", "no such value exists"], "F",
-      r"Try $x^3 - 2x^2 + 3x - 4 = (x^2 - x + k)(x + m)$: comparing $x^2$: $m - 1 = -2 \Rightarrow m = -1$. Then $x$: $k - m = k + 1 = 3 \Rightarrow k = 2$. Constant: $km = -2 \neq -4$. No value of $k$ works.", diff=2),
+    Q("POL-16", T, "MM1.6", r"For which value of $k$ does $x^2 - x + k$ divide exactly into $x^3 - 2x^2 + 3x - 2$?",
+      ["$2$", "$-2$", "$4$", "$1$", "$3$", "no such value exists"], "A",
+      r"Write $x^3 - 2x^2 + 3x - 2 = (x^2 - x + k)(x + m)$: comparing $x^2$: $m - 1 = -2 \Rightarrow m = -1$. Then $x$: $k - m = k + 1 = 3 \Rightarrow k = 2$. Check the constant: $km = 2 \times (-1) = -2$ ✓. So $k = 2$.", diff=2),
 ]
 

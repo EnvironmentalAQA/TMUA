@@ -33,8 +33,8 @@ QUESTIONS = [
       r"Sine rule: $\dfrac{\sin C}{6} = \dfrac{\sin 30^\circ}{4}$, so $\sin C = \frac34$. Since $BC = 4 < AB = 6$ and $4 > 6\sin30^\circ = 3$, both the acute and obtuse values of $C$ give valid triangles: the ambiguous case, two triangles.", diff=2),
 
     Q("TRI-08", T, "MM4.2", r"The perimeter of a sector of radius $r$ and angle $\theta$ radians is $20$, and its area is $16$. Find the possible values of $r$.",
-      [r"$2$ or $8$", r"$4$ only", r"$2$ or $4$", r"$4$ or $8$", r"$1$ or $16$", r"$8$ only"], "A",
-      r"$2r + r\theta = 20$ and $\frac12 r^2\theta = 16$. From the first $r\theta = 20 - 2r$; then $\frac12 r(20 - 2r) = 16 \Rightarrow r^2 - 10r + 16 = 0 \Rightarrow r = 2$ or $8$.", diff=2),
+      [r"$2$ or $8$", r"$4$ only", r"$2$ or $4$", r"$4$ or $8$", r"$1$ or $16$", r"$8$ only"], "F",
+      r"$2r + r\theta = 20$ and $\frac12 r^2\theta = 16$. From the first $r\theta = 20 - 2r$; then $\frac12 r(20 - 2r) = 16 \Rightarrow r^2 - 10r + 16 = 0 \Rightarrow r = 2$ or $8$. But $r = 2$ needs $\theta = \frac{16}{2} = 8$, more than a full turn ($2\pi \approx 6.28$), so it is impossible. Only $r = 8$ (with $\theta = \frac12$) works.", diff=2),
 
     Q("TRI-09", T, "MM4.1", r"Two sides of a triangle are $3$ and $5$ and the included angle is $\theta$, where $\cos\theta = -\dfrac{1}{5}$. Find the length of the third side.",
       [r"$\sqrt{40}$", r"$\sqrt{28}$", r"$6$", r"$\sqrt{34}$", r"$\sqrt{31}$", r"$7$"], "A",
@@ -64,7 +64,7 @@ III. The triangle cannot be isosceles.""", ROMAN3, "E",
       r"Let the height be $h$. $AB = h\sqrt3$ and $CB = \frac{h}{\sqrt3}$. $AB - CB = 20 \Rightarrow h\left(\sqrt3 - \frac1{\sqrt3}\right) = \frac{2h}{\sqrt3} = 20 \Rightarrow h = 10\sqrt3$.", diff=2),
 
     Q("TRI-15", T, "MM4.1", r"Triangle $ABC$ has $AB = 7$, $BC = 8$, $CA = 9$. Find the area of the triangle.",
-      [r"$12\sqrt{5}$", r"$24\sqrt5$", r"$6\sqrt{5}$", r"$28$", r"$\sqrt{720}$", r"$30$"], "A",
+      [r"$12\sqrt{5}$", r"$24\sqrt5$", r"$6\sqrt{5}$", r"$28$", r"$\sqrt{360}$", r"$30$"], "A",
       r"$\cos A = \dfrac{49 + 81 - 64}{2\cdot7\cdot9} = \dfrac{66}{126} = \dfrac{11}{21}$, so $\sin A = \dfrac{\sqrt{441 - 121}}{21} = \dfrac{\sqrt{320}}{21} = \dfrac{8\sqrt5}{21}$. Area $= \frac12\cdot7\cdot9\cdot\frac{8\sqrt5}{21} = 12\sqrt5$.", diff=2),
 
     Q("TRI-16", T, "MM4.2", r"Two circles of radius $2$ have their centres a distance $2$ apart. Find the area of the region common to both circles.",

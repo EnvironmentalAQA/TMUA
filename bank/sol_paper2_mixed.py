@@ -358,13 +358,13 @@ SOLUTIONS = {
          r"Evaluate both sides for each - no cleverness needed."),
         (r"$x=3$: $2^3 = 8$ and $3^2 = 9$. Since $8 < 9$, the claim fails. **Counterexample.**",
          r"Hypothesis ($x$ real) satisfied, conclusion false."),
-        (r"Why here? $2^x$ and $x^2$ cross at $x=2$ (both $4$) and again near $x=4$ (both $16$), so the quadratic is ahead between them.",
+        (r"Why here? $2^x$ and $x^2$ are equal at $x=2$ (both $4$) and at $x=4$ (both $16$), and the quadratic is ahead between them.",
          r"Knowing where the curves cross tells you exactly where to hunt."),
     ],
     pitfalls=[r"Testing only large $x$, where the exponential dominates and the claim holds.",
-              r"Overlooking the window: the two sides are equal at $x=2$ and $x=4$, so the quadratic leads strictly between them - that is where a counterexample must lie.",
+              r"Overlooking the window: the two sides are equal at $x=2$ and $x=4$, so the quadratic leads strictly between them - that is where a positive counterexample must lie. (It also leads for negative $x$ below about $-0.77$.)",
               r"Assuming exponentials always beat polynomials - true only eventually."],
-    takeaway=r"$2^x$ and $x^2$ meet at $x=2$ and $x=4$; between them the quadratic is larger. 'Eventually bigger' is not 'always bigger'."),
+    takeaway=r"For positive $x$, $2^x$ and $x^2$ meet at $x=2$ and $x=4$; between them the quadratic is larger. 'Eventually bigger' is not 'always bigger'."),
 
 "X2-23": Sol(
     idea=r"Three claims about an arithmetic sequence, settled by the $n$th-term and sum formulas.",

@@ -196,7 +196,7 @@ SOLUTIONS = {
          r"Dividing subtracts indices."),
     ],
     pitfalls=[r"Using $8^4 = 2^{7}$ (adding instead of multiplying the indices).",
-              r"Sign slip on the $-5$, giving $2^{11-6} = 32$."],
+              r"Sign slip on the $-5$: $2^{12+5}$ in the numerator gives $2^{17-6} = 2^{11}$."],
     takeaway=r"Rewrite every number as a power of the same base, then just add and subtract indices."),
 
 "NUM-14": Sol(

@@ -47,7 +47,7 @@ III. A line of best fit could be used to estimate the mark of a student who revi
 
     Q("STA-10", S, "M6.3", r"For which of the following data sets is the mean greater than the median?",
       [r"$1, 2, 3, 4, 20$", r"$1, 2, 3, 4, 5$", r"$1, 10, 11, 12, 13$", r"$5, 5, 5, 5, 5$", r"$2, 4, 6, 8, 10$"], "A",
-      r"A large outlier pulls the mean above the median: mean $6 > $ median $3$. In B, D, E the mean equals the median; in C the mean $9.4 <$ median $11$.", diff=1),
+      r"A large outlier pulls the mean above the median: mean $6 > $ median $3$. The three evenly balanced sets have mean equal to median, and for $1, 10, 11, 12, 13$ the mean $9.4 <$ median $11$.", diff=1),
 
     # ---------------- probability ----------------
     Q("PRO-01", P, "M7.7", r"A bag contains $4$ red and $6$ blue counters. Two counters are taken at random without replacement. Find the probability that they are different colours.",
@@ -74,7 +74,7 @@ III. $P(A \text{ or } B) = 0.8$""", ROMAN3, "F",
       r"$0.15 \times 200 = 30$.", diff=1),
 
     Q("PRO-06", P, "M7.7", r"In a class of $30$, $18$ study French, $12$ study German and $5$ study both. A student is chosen at random. Given that the student studies French, what is the probability that they also study German?",
-      [r"$\dfrac{5}{18}$", r"$\dfrac{5}{12}$", r"$\dfrac{1}{6}$", r"$\dfrac{5}{30}$", r"$\dfrac{13}{18}$", r"$\dfrac{5}{25}$"], "A",
+      [r"$\dfrac{5}{18}$", r"$\dfrac{5}{12}$", r"$\dfrac{7}{18}$", r"$\dfrac{5}{30}$", r"$\dfrac{13}{18}$", r"$\dfrac{5}{25}$"], "A",
       r"Conditional on French ($18$ students), $5$ also study German: $\frac{5}{18}$.", diff=1),
 
     Q("PRO-07", P, "M7.6", r"Three fair coins are tossed. Find the probability of getting more heads than tails.",
@@ -94,7 +94,7 @@ III. $P(A \text{ or } B) = 0.8$""", ROMAN3, "F",
       r"$\left(\frac56\right)^2 \cdot \frac16 = \frac{25}{216}$.", diff=1),
 
     Q("PRO-11", P, "M7.6", r"Two cards are drawn at random from a standard pack of $52$ without replacement. Which of the following expressions is the probability that both are aces?",
-      [r"$\dfrac{4}{52} \times \dfrac{3}{51}$", r"$\dfrac{4}{52} \times \dfrac{4}{52}$", r"$\dfrac{4}{52} \times \dfrac{3}{52}$", r"$\dfrac{4}{52} + \dfrac{3}{51}$", r"$\dfrac{1}{13} \times \dfrac{1}{13}$", r"$\dfrac{2}{52}$"], "A",
+      [r"$\dfrac{4}{52} \times \dfrac{3}{51}$", r"$\dfrac{4}{52} \times \dfrac{4}{52}$", r"$\dfrac{4}{52} \times \dfrac{3}{52}$", r"$\dfrac{4}{52} + \dfrac{3}{51}$", r"$\dfrac{4}{52} \times \dfrac{1}{51}$", r"$\dfrac{2}{52}$"], "A",
       r"Without replacement the second draw has $3$ aces among $51$ cards.", diff=1),
 
     Q("PRO-12", P, "M7.7", r"Events $A$ and $B$ are mutually exclusive with $P(A) = 0.3$ and $P(B) = 0.4$. Find $P(\text{neither } A \text{ nor } B)$.",
@@ -113,9 +113,9 @@ QUESTIONS += [
     Q("STA-33", S, "M6.3", r"A data set has mean $20$ and standard deviation $4$. Each value $x$ is replaced by $50 - 2x$. What are the new mean and standard deviation?",
       [r"mean $10$, standard deviation $8$", r"mean $10$, standard deviation $-8$", r"mean $-10$, standard deviation $8$", r"mean $10$, standard deviation $42$", r"mean $30$, standard deviation $8$"], "A",
       r"The mean follows the transformation: $50 - 2(20) = 10$. The spread is scaled by $|-2| = 2$ and unaffected by adding $50$, so the standard deviation is $8$.", diff=2),
-    Q("PRO-31", P, "M7.4", r"A bag contains $4$ red and $6$ blue counters. Two counters are taken at random without replacement. What is the probability that they are different colours?",
-      [r"$\frac{8}{15}$", r"$\frac{12}{25}$", r"$\frac{4}{15}$", r"$\frac{24}{50}$", r"$\frac{7}{15}$"], "A",
-      r"$P(RB) + P(BR) = \frac{4}{10}\cdot\frac{6}{9} + \frac{6}{10}\cdot\frac{4}{9} = \frac{48}{90} = \frac{8}{15}$.", diff=1),
+    Q("PRO-31", P, "M7.4", r"A bag contains $5$ red and $3$ blue counters. Three counters are taken at random without replacement. What is the probability that at least one of them is blue?",
+      [r"$\frac{23}{28}$", r"$\frac{5}{28}$", r"$\frac{15}{28}$", r"$\frac{387}{512}$", r"$\frac{3}{8}$"], "A",
+      r"$P(\text{no blue}) = \frac58 \cdot \frac47 \cdot \frac36 = \frac{60}{336} = \frac{5}{28}$, so $P(\text{at least one blue}) = 1 - \frac{5}{28} = \frac{23}{28}$.", diff=1),
     Q("PRO-32", P, "M7.6", r"""Events $A$ and $B$ have $P(A) = 0.5$, $P(B) = 0.4$ and $P(A \cup B) = 0.7$. Which of the following is/are true?
 
 I. $A$ and $B$ are independent.

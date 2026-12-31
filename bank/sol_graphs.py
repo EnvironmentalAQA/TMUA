@@ -214,10 +214,10 @@ SOLUTIONS = {
          r"For nested transformations, the operation applied directly to $x$ (here the shift) is done **last**."),
         (r"Check with a point: $y = \sqrt{4-x}$ passes through $(4, 0)$; $\sqrt{-x}$ passes through $(0,0)$, which moves to $(4,0)$ after shifting right ✓.",
          r"A point check settles order questions decisively."),
-        (r"Verify the other order fails: translating first gives $\sqrt{x-4}$, then reflecting gives $\sqrt{-x-4}$ - not the target.",
+        (r"Verify the other order fails: translating $4$ right first gives $\sqrt{x-4}$, then reflecting gives $\sqrt{-x-4}$ - not the target.",
          r"Different sequences give genuinely different graphs."),
     ],
-    pitfalls=[r"Choosing 'translate then reflect', which gives $\sqrt{-x-4}$.",
+    pitfalls=[r"Choosing 'translate $4$ right, then reflect', which gives $\sqrt{-x-4}$. (If you reflect second, the translation must be $4$ **left**.)",
               r"Reflecting in the $x$-axis instead of the $y$-axis."],
     takeaway=r"Rewrite as $f(\pm(x - h))$ and test a point; with mixed reflections and shifts the order is not interchangeable."),
 

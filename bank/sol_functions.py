@@ -189,7 +189,7 @@ SOLUTIONS = {
         (r"Solve: $4a = -8$, so $a = -2$.",
          r"Negative, which makes sense: the curve passes below its vertex, so it opens downwards."),
     ],
-    pitfalls=[r"Taking $b = -2$ and getting $a = -\frac12$ from $a(0-2)^2$... (the same here, but the sign confusion bites when the point is not symmetric).",
+    pitfalls=[r"Forgetting to square: $2a + 5 = -3$ gives $a = -4$ - an offered option.",
               r"Answering $+2$ and ignoring that the parabola must open downwards to reach $y = -3$."],
     takeaway=r"Sanity-check the sign of $a$ against the picture: if the curve drops below the vertex, $a < 0$."),
 
@@ -205,7 +205,7 @@ SOLUTIONS = {
         (r"Add: $a + b = -8$.",
          r"The question asks for the sum, not for either value alone."),
     ],
-    pitfalls=[r"Using $3 - a = 1$ and getting $a = 2$, which flips the sign of the answer.",
+    pitfalls=[r"Using $3 - a = 1$ and getting $a = 2$, which gives $a + b = -4$ - an offered option.",
               r"Answering $-2$ or $-6$ (one of the two constants) instead of their sum."],
     takeaway=r"$f(x - a) + b$ shifts by $(+a, +b)$; set up one equation per coordinate."),
 

@@ -16,7 +16,7 @@ SOLUTIONS = {
          r"$10 \times 108 = 1080$."),
     ],
     pitfalls=[r"Forgetting the $2^{2}$ and answering $270$.",
-              r"Using $3^3 = 9$ or cubing only the $x$, giving $360$ - both are offered."],
+              r"Taking $3^3$ as $9$, giving $360$ - an offered option. Cubing only the $x$ and leaving the $3$ gives $120$."],
     takeaway=r"The general term $\binom nr a^{n-r}b^r$ carries **three** factors: the binomial coefficient and a power of each part."),
 
 "BIN-02": Sol(
@@ -162,7 +162,7 @@ SOLUTIONS = {
          r"Rational, as expected - a sure sign the cancellation was done correctly."),
     ],
     pitfalls=[r"Forgetting the factor $2$ and answering $17$.",
-              r"Keeping a surd term and choosing $34 + 24\sqrt2$, which is $(\sqrt2+1)^4$ alone."],
+              r"Keeping a surd term and choosing $34 + 24\sqrt2$, which is $2(\sqrt2+1)^4$; one bracket alone is $17 + 12\sqrt2$."],
     takeaway=r"Adding conjugate binomials kills the odd terms, leaving a rational answer - expand only the even ones."),
 
 "BIN-12": Sol(

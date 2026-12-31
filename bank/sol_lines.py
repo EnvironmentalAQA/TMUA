@@ -15,7 +15,7 @@ SOLUTIONS = {
         (r"Clear fractions and tidy: $3y + 9 = -2x + 4 \Rightarrow 2x + 3y + 5 = 0$.",
          r"Multiply through by $3$ first, then collect everything on one side."),
     ],
-    pitfalls=[r"Using $y - 3$ instead of $y + 3$, which gives $2x + 3y - 5 = 0$ - an offered option.",
+    pitfalls=[r"Using $y - 3$ instead of $y + 3$, which gives $2x + 3y - 13 = 0$ - an offered option.",
               r"Taking the perpendicular gradient as $-\frac32$ or $\frac23$."],
     takeaway=r"Negative **reciprocal**, and substitute the point with its own sign: $y - (-3) = y + 3$."),
 
@@ -123,7 +123,7 @@ SOLUTIONS = {
         (r"Solve: $-2k = -3(k-1) \Rightarrow -2k = -3k + 3 \Rightarrow k = 3$.",
          r"Check: gradients $-1$ and $1$, product $-1$ ✓."),
     ],
-    pitfalls=[r"Mishandling the sign of $b$ in the second line and getting $k = -3$ - which is offered.",
+    pitfalls=[r"Expanding $-3(k-1)$ as $-3k - 3$, which gives $k = -3$ - an offered option.",
               r"Setting the product to $+1$ or the gradients equal (that would be the parallel condition)."],
     takeaway=r"Read gradients as $-\frac ab$ straight from $ax + by = c$, watching the sign of $b$ carefully."),
 

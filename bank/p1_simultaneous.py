@@ -17,7 +17,7 @@ QUESTIONS = [
       r"$3x < 9 \Rightarrow x < 3$. $x^2 > 4 \Rightarrow x < -2$ or $x > 2$. Combining: $x < -2$ or $2 < x < 3$.", diff=1),
 
     Q("SIM-04", T, "MM1.4", r"The line $y = x + k$ meets the circle $x^2 + y^2 = 8$ at exactly one point. Find the possible values of $k$.",
-      [r"$k = \pm 4$", r"$k = \pm 2$", r"$k = \pm 2\sqrt{2}$", r"$k = \pm \sqrt{8}$", r"$k = \pm 8$", r"$k = 4$ only"], "A",
+      [r"$k = \pm 4$", r"$k = \pm 2$", r"$k = \pm 2\sqrt{2}$", r"$k = \pm 2\sqrt{6}$", r"$k = \pm 8$", r"$k = 4$ only"], "A",
       r"$x^2 + (x+k)^2 = 8 \Rightarrow 2x^2 + 2kx + k^2 - 8 = 0$. Tangent when $4k^2 - 8(k^2 - 8) = 0 \Rightarrow -4k^2 + 64 = 0 \Rightarrow k = \pm 4$.", diff=1),
 
     Q("SIM-05", T, "MM1.5", r"For how many integers $n$ is $n^2 - 10n + 16 < 0$?",

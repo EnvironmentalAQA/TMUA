@@ -42,7 +42,7 @@ SOLUTIONS = {
          r"Write each step on its own line - the numbers grow quickly and a single slip propagates."),
     ],
     pitfalls=[r"Stopping at $x_4 = 28$ (an offered option) by miscounting the steps: going from $x_1$ to $x_5$ takes **four** applications.",
-              r"Reading the rule as $3(x_n - 2)$, which gives $x_5 = 162$ - also offered."],
+              r"Ignoring the $-2$ and only tripling, which gives $x_5 = 2 \times 3^4 = 162$ - also offered."],
     takeaway=r"Count the applications carefully: reaching $x_k$ from $x_1$ takes $k - 1$ steps."),
 
 "SEQ-04": Sol(

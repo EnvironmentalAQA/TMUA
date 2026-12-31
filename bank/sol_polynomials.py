@@ -31,7 +31,7 @@ SOLUTIONS = {
         (r"Set to zero (factor $\Rightarrow$ remainder zero): $4a = 12$, so $a = 3$.",
          r"That is precisely the Factor Theorem."),
     ],
-    pitfalls=[r"Using $x = 2$ instead of $x = -2$, which gives $a = -3$ - an offered option.",
+    pitfalls=[r"Using $x = 2$ instead of $x = -2$: $f(2) = 16 + 4a - 10 - 6 = 4a$, which wrongly gives $a = 0$.",
               r"Sign slips on $(-2)^3$ and $-5(-2)$; write each term out separately."],
     takeaway=r"Factor $(x + k)$ means substitute $x = -k$ and set the result to zero."),
 
@@ -94,7 +94,7 @@ SOLUTIONS = {
          r"Two linear equations in two unknowns."),
     ],
     pitfalls=[r"Assuming the remainder is a constant and trying to force a single number.",
-              r"Sign error at $x = -1$: $a(-1) + b = -a + b$, not $a - b$, which would give $2x - 1$ (an offered option)."],
+              r"Sign error at $x = -1$: $a(-1) + b = -a + b$, not $a - b$, which would give $a = 1$, $b = 2$ and the remainder $x + 2$ (an offered option)."],
     takeaway=r"Remainder on division by a degree-$n$ divisor has degree $< n$; substitute the divisor's roots to find its coefficients."),
 
 "POL-07": Sol(
@@ -152,7 +152,7 @@ SOLUTIONS = {
     steps=[
         (r"Write $x^3 + px + q = (x - 2)^2(x - r)$.",
          r"A cubic with a repeated root $2$ and one other root $r$ must take this form (leading coefficient $1$)."),
-        (r"Compare $x^2$ coefficients. The left-hand side has none, so the coefficient is $0$; expanding the right gives $-(4 + r)\,$... more precisely $(x^2 - 4x + 4)(x - r)$ has $x^2$ coefficient $-r - 4$.",
+        (r"Compare $x^2$ coefficients. The left-hand side has none, so the coefficient is $0$; on the right, $(x^2 - 4x + 4)(x - r)$ has $x^2$ coefficient $-r - 4$.",
          r"The **absence** of a term is information: its coefficient is zero."),
         (r"So $-r - 4 = 0$, giving $r = -4$.",
          r"One comparison is enough to find the third root."),
@@ -242,21 +242,21 @@ SOLUTIONS = {
     takeaway=r"$p(1)$ is the sum of all coefficients - a one-second route to questions like this."),
 
 "POL-16": Sol(
-    idea=r"An 'assume it exists' question where the honest answer is that it does not. Comparing coefficients over-determines $k$, and the system is inconsistent.",
+    idea=r"'Divides exactly' means the quotient is linear with no remainder. Compare coefficients, then use the spare equation as a check.",
     steps=[
-        (r"If $x^2 - x + k$ divides exactly, the quotient is linear: $x^3 - 2x^2 + 3x - 4 = (x^2 - x + k)(x + m)$.",
+        (r"If $x^2 - x + k$ divides exactly, the quotient is linear: $x^3 - 2x^2 + 3x - 2 = (x^2 - x + k)(x + m)$.",
          r"Cubic $\div$ quadratic $=$ linear, and 'divides exactly' means no remainder term."),
         (r"Compare $x^2$: $m - 1 = -2$, so $m = -1$.",
          r"The $x^2$ terms are $mx^2$ and $-x^2$."),
         (r"Compare $x$: $k - m = 3$, so $k = 2$.",
          r"The $x$ terms are $kx$ and $-mx$."),
-        (r"Check the constant term: $km = 2 \times (-1) = -2$, but the cubic has $-4$. Contradiction.",
+        (r"Check the constant term: $km = 2 \times (-1) = -2$, which matches the cubic ✓.",
          r"With three equations and two unknowns the system is over-determined - the last equation is a genuine test, not a formality."),
-        (r"So no value of $k$ works: the answer is 'no such value exists'.",
-         r"The bracketed 'assume such a value exists' is a deliberate misdirection."),
+        (r"So $k = 2$, and $x^3 - 2x^2 + 3x - 2 = (x^2 - x + 2)(x - 1)$.",
+         r"If the constant had not matched, the answer would have been that no such value exists."),
     ],
     pitfalls=[r"Stopping at $k = 2$ and never checking the constant term.",
-              r"Trusting the question's hint that a value exists - always verify all the coefficients."],
-    takeaway=r"When comparing coefficients gives more equations than unknowns, the leftover equations must be checked; they can reveal that no solution exists."),
+              r"Sign slip in the $x$ terms: using $k + m = 3$ instead of $k - m = 3$ gives $k = 4$, which is offered but fails the constant check."],
+    takeaway=r"When comparing coefficients gives more equations than unknowns, the leftover equation is a free check, and it would reveal it if no solution existed."),
 
 }

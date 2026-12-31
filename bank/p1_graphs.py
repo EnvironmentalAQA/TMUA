@@ -16,7 +16,7 @@ QUESTIONS = [
       [r"$y = -(x - 2)^2(x + 1)$", r"$y = (x - 2)^2(x + 1)$", r"$y = (x + 2)^2(x - 1)$", r"$y = -(x + 2)^2(x - 1)$", r"$y = (x - 2)(x + 1)^2$"], "A",
       r"Touching at $2$ needs the factor $(x - 2)^2$ and crossing at $-1$ the factor $(x + 1)$. $y = (x-2)^2(x+1)$ has $y$-intercept $4 > 0$, so the sign is reversed: $y = -(x-2)^2(x+1)$ with intercept $-4$.", diff=1),
 
-    Q("GRA-04", T, "MM8.7", r"The line $y = x + c$ and the curve $y = \dfrac{1}{x}$ have no points of intersection. Find the complete set of values of $c$.",
+    Q("GRA-04", T, "MM8.7", r"For which values of the constant $c$ do the line $y = x + c$ and the curve $y = \dfrac{1}{x}$ have no points of intersection?",
       [r"$-2 < c < 2$", r"$c < -2$ or $c > 2$", r"$c > 2$", r"$c < 2$", r"$-1 < c < 1$", r"no such values"], "F",
       r"$x^2 + cx - 1 = 0$ always has discriminant $c^2 + 4 > 0$: two intersections for every $c$. So there are no values of $c$ with no intersection.", diff=2),
 
@@ -60,8 +60,8 @@ III. It lies entirely on or above the line $y = 0$.""", ROMAN3, "H",
       r"The graph of $y = |x^2 - 4|$ is a W-shape with minima $0$ at $x = \pm2$ and a local maximum $4$ at $x = 0$. A horizontal line gives three solutions only when it passes through the local maximum: $k = 4$. One value.", diff=2),
 
     Q("GRA-14", T, "MM8.1", r"The graph of $y = \sqrt{x}$ is transformed to $y = \sqrt{4 - x}$. Which sequence of transformations achieves this?",
-      [r"reflect in the $y$-axis, then translate $4$ units in the positive $x$-direction", r"translate $4$ units in the positive $x$-direction, then reflect in the $y$-axis", r"reflect in the $x$-axis, then translate $4$ units in the positive $y$-direction", r"translate $4$ units in the negative $x$-direction, then reflect in the $y$-axis", r"stretch parallel to the $x$-axis with factor $4$"], "A",
-      r"$\sqrt{4 - x} = \sqrt{-(x - 4)}$: reflect $y = \sqrt x$ in the $y$-axis to get $\sqrt{-x}$, then translate $4$ to the right. (Translating first then reflecting gives $\sqrt{-x - 4}$.)", diff=2),
+      [r"reflect in the $y$-axis, then translate $4$ units in the positive $x$-direction", r"translate $4$ units in the positive $x$-direction, then reflect in the $y$-axis", r"reflect in the $x$-axis, then translate $4$ units in the positive $y$-direction", r"translate $4$ units in the positive $y$-direction, then reflect in the $y$-axis", r"stretch parallel to the $x$-axis with factor $4$"], "A",
+      r"$\sqrt{4 - x} = \sqrt{-(x - 4)}$: reflect $y = \sqrt x$ in the $y$-axis to get $\sqrt{-x}$, then translate $4$ to the right. (Translating $4$ to the right first and then reflecting gives $\sqrt{-x - 4}$.)", diff=2),
 
     Q("GRA-15", T, "MM8.6", r"""The cubic $y = x^3 + ax + b$ has three distinct real roots. Which of the following statements must be true?
 

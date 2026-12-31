@@ -41,7 +41,7 @@ QUESTIONS = [
       r"$a^3 = 6a^2 \Rightarrow a = 6$.", diff=1),
 
     Q("MEN-10", T, "M5.7", r"A square-based pyramid has base side $6$ and all slant edges of length $9$. Find its height.",
-      [r"$\sqrt{63}$", r"$\sqrt{72}$", r"$\sqrt{45}$", r"$3\sqrt{6}$", r"$6$", r"$\sqrt{81 - 36}$"], "A",
+      [r"$\sqrt{63}$", r"$\sqrt{72}$", r"$\sqrt{45}$", r"$3\sqrt{6}$", r"$6$", r"$\sqrt{99}$"], "A",
       r"Half the base diagonal is $3\sqrt2$, so $h^2 = 81 - 18 = 63$.", diff=2),
 
     Q("MEN-11", T, "M5.16", r"""Which of the following statements is/are true?
