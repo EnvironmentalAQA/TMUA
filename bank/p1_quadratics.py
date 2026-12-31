@@ -57,7 +57,7 @@ III. The equation $f(x) = 4$ has exactly one real solution""", ROMAN3, "H",
 
     Q("QUA-13", T, "MM1.3", r"Which of the following quadratics has its vertex in the second quadrant (where $x < 0$ and $y > 0$)?",
       [r"$y = x^2 + 4x + 1$", r"$y = x^2 - 4x + 5$", r"$y = -x^2 - 2x - 3$", r"$y = x^2 + 6x + 10$", r"$y = -x^2 + 2x + 1$"], "D",
-      r"Complete the square: A vertex $(-2, -3)$; B $(2, 1)$; C $(-1, -2)$; D $(-3, 1)$, which has $x < 0$ and $y > 0$; E $(1, 2)$. So D.", diff=1),
+      r"Complete the square: $x^2 + 6x + 10 = (x + 3)^2 + 1$ has vertex $(-3, 1)$, with $x < 0$ and $y > 0$. The others: $x^2 + 4x + 1$ has $(-2, -3)$; $x^2 - 4x + 5$ has $(2, 1)$; $-x^2 - 2x - 3$ has $(-1, -2)$; $-x^2 + 2x + 1$ has $(1, 2)$.", diff=1),
 
     Q("QUA-14", T, "MM1.3", r"The equation $x^2 - 2mx + m + 6 = 0$ has two distinct positive roots. Find the complete set of values of $m$.",
       [r"$m > 3$", r"$m < -2$ or $m > 3$", r"$m > -6$", r"$-6 < m < -2$", r"$m > 0$", r"$-2 < m < 3$"], "A",

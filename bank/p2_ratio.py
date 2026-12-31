@@ -41,7 +41,7 @@ QUESTIONS = [
       r"$p = a\sqrt q$ and $q = \frac{b}{r}$, so $p = a\sqrt{\frac br} = \frac{a\sqrt b}{\sqrt r}$.", diff=2),
 
     Q("RAT-10", T, "M3.11", r"$\pounds 2000$ is invested at $5\%$ compound interest per year. Which expression gives the amount after $n$ years?",
-      [r"$2000 \times 1.05^{n}$", r"$2000 + 100n$", r"$2000 \times 0.05^{n}$", r"$2000 \times 1.5^{n}$", r"$2000(1 + 0.05n)$", r"$2000 \times 5^{n}$"], "A",
+      [r"$2000 \times 1.05^{n}$", r"$2000 + 100n$", r"$2000 \times 0.05^{n}$", r"$2000 \times 1.5^{n}$", r"$2000(1 + 0.05)n$", r"$2000 \times 5^{n}$"], "A",
       r"Compound growth multiplies by $1.05$ each year.", diff=1),
 
     Q("RAT-11", T, "M3.1", r"On a map with scale $1 : 25\,000$, a lake has area $8$ cm$^2$. What is the actual area of the lake in km$^2$?",

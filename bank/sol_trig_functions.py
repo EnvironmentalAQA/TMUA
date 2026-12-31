@@ -149,7 +149,7 @@ SOLUTIONS = {
         (r"Bound the solutions: $|\sin x| \leq 1$, so $\left|\frac{x}{10}\right| \leq 1$, i.e. $-10 \leq x \leq 10$.",
          r"Outside that range the line is beyond the reach of the sine curve, so no intersections are possible."),
         (r"Note both sides are odd functions, so intersections come in $\pm$ pairs; count for $x > 0$ and double, then add $x = 0$ (which is a solution).",
-         r"$\sin(-x) = -\sin(-x)$... more simply, if $x_0$ is a solution so is $-x_0$, because both sides change sign together."),
+         r"$\sin(-x) = -\sin x$ and $\frac{-x}{10} = -\frac{x}{10}$, so if $x_0$ is a solution then so is $-x_0$."),
         (r"For $0 < x \leq 10$: on $(0, \pi)$ the sine hump starts steeper than the line and ends below it, giving **one** crossing. On $(\pi, 2\pi)$ the sine is negative while the line is positive: **none**.",
          r"Near $0$, $\sin x$ rises much faster than $\frac{x}{10}$; by $x = \pi$ it has returned to $0$, below the line's value $0.31$."),
         (r"On $(2\pi, 3\pi)$ (i.e. up to $9.42$) the line runs from $0.63$ to $0.94$ while the sine hump rises to $1$ and falls back: **two** crossings. Beyond $3\pi$ the next hump starts past $x = 4\pi > 10$.",

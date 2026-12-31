@@ -24,7 +24,7 @@ IV. Dividing both sides by $(a - b)$: $a + b = b$.
 V. So $2b = b$, and hence $2 = 1$.
 
 On which line does the first error occur?""",
-      ["IV", "II", "III", "V", "I"], "A",
+      ["I", "II", "III", "IV", "V"], "D",
       r"Since $a = b$, $a - b = 0$ and dividing by zero is invalid.", diff=1, tags=("fixed",)),
 
     Q("ERR-03", T, "Err2", r"""A student tries to solve $\sin\theta = \sin 40^\circ$ for $0^\circ \leq \theta < 360^\circ$.
@@ -77,7 +77,7 @@ Which of the following is correct?""",
       ["All three lines are correct.", "Line II is wrong: taking logarithms reverses an inequality.", r"Line III is wrong: $\log_{10}\frac12$ is positive.", r"Line II is wrong: $\log_{10} 0.1 = 1$.", "Line I is wrong."], "A",
       r"Logarithms are increasing functions, so line II is valid; $\log_{10}\frac12 < 0$, so reversing the inequality in line III is correct.", diff=2, tags=("fixed",)),
 
-    Q("ERR-08", T, "Err1", r"""Claim: if $n$ is an integer and $n^2$ is divisible by $4$, then $n$ is divisible by $4$.
+    Q("ERR-08", T, "Err1", r"""Claim: if $n$ is a positive integer and $n^2$ is divisible by $4$, then $n$ is divisible by $4$.
 
 I. Suppose $n^2$ is divisible by $4$.
 II. Then $n^2 = 4k$ for some integer $k$.

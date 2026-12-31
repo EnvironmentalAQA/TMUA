@@ -351,7 +351,7 @@ SOLUTIONS.update({
         (r"So $d + e = 30 - 3 - 3 - 5 = 19$ with $5 \leq d \leq e$.", r"These are the fourth and fifth values."),
         (r"$d = 5$ would give two $5$s, tying with the two $3$s, so $d \geq 6$; $d = e$ would also tie. Take $d = 6$, giving $e = 13$.", r"Smallest allowed $d$ maximises $e$."),
     ],
-    pitfalls=[r"Taking $d = 5$ to get $e = 14$ - the mode is then no longer unique.", r"Ignoring the mode altogether and answering $19$."],
+    pitfalls=[r"Taking $d = 5$ to get $e = 14$ - the mode is then no longer unique.", r"Answering $19$, which is $d + e$, the total of the **two** largest values."],
     takeaway=r"Maximise one value by minimising the others, checking every condition (especially 'unique')."),
 "STA-32": Sol(
     idea=r"A combined mean is a **weighted** mean: work with totals, not with the two means.",
@@ -370,14 +370,14 @@ SOLUTIONS.update({
     pitfalls=[r"Giving a negative standard deviation.", r"Applying the $+50$ to the standard deviation as well."],
     takeaway=r"For $y = a + bx$: mean $a + b\bar{x}$, standard deviation $|b|\sigma$."),
 "PRO-31": Sol(
-    idea=r"'Different colours' can happen in two orders; add the probabilities of both branches.",
+    idea=r"'At least one' is easiest through its complement: find the probability of none and subtract from $1$.",
     steps=[
-        (r"$P(\text{red then blue}) = \frac{4}{10} \times \frac{6}{9} = \frac{24}{90}$.", r"Without replacement, the second draw is out of $9$."),
-        (r"$P(\text{blue then red}) = \frac{6}{10} \times \frac{4}{9} = \frac{24}{90}$.", r"The other order."),
-        (r"Total $= \frac{48}{90} = \frac{8}{15}$.", r"The two cases are mutually exclusive, so add."),
+        (r"The complement of 'at least one blue' is 'all three red'.", r"One case to work out instead of three (one, two or three blue)."),
+        (r"$P(\text{all red}) = \frac58 \times \frac47 \times \frac36 = \frac{60}{336} = \frac{5}{28}$.", r"Without replacement, both the reds and the total drop by one each time."),
+        (r"$1 - \frac{5}{28} = \frac{23}{28}$.", r"Subtract from $1$ to return to the event asked for."),
     ],
-    pitfalls=[r"Using replacement: $2 \times \frac{4}{10} \times \frac{6}{10} = \frac{12}{25}$.", r"Counting only one order: $\frac{4}{15}$."],
-    takeaway=r"List the orders in which an unordered event can happen, then add."),
+    pitfalls=[r"Stopping at $\frac{5}{28}$, the probability of **no** blue.", r"Finding the probability of **exactly** one blue: $3 \times \frac38 \times \frac57 \times \frac46 = \frac{15}{28}$.", r"Using replacement: $1 - \left(\frac58\right)^3 = \frac{387}{512}$."],
+    takeaway=r"'At least one' $= 1 -$ 'none'."),
 "PRO-32": Sol(
     idea=r"Find $P(A \cap B)$ from the addition rule; then independence, exclusivity and conditional probability all follow from it.",
     steps=[

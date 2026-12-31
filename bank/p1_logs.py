@@ -31,16 +31,16 @@ QUESTIONS = [
     Q("LOG-07", T, "MM5.2", r"""Which of the following statements is/are true for all positive real $x$ and $y$?
 
 I. $\log_{10}(x + y) = \log_{10} x + \log_{10} y$
-II. $\log_{10}(xy)^2 = 2\log_{10} x + 2\log_{10} y$
+II. $\log_{10}\left((xy)^2\right) = 2\log_{10} x + 2\log_{10} y$
 III. $\log_{10} x - \log_{10} y = \log_{10} x \div \log_{10} y$""", ROMAN3, "C",
-      r"II is correct: $\log(xy)^2 = 2\log(xy) = 2\log x + 2\log y$. I and III confuse the laws: $\log$ of a sum has no simple form, and a difference of logs is $\log$ of a quotient, not a quotient of logs.", paper=2, tags=("roman",), diff=1),
+      r"II is correct: $\log\left((xy)^2\right) = 2\log(xy) = 2\log x + 2\log y$. I and III confuse the laws: $\log$ of a sum has no simple form, and a difference of logs is $\log$ of a quotient, not a quotient of logs.", paper=2, tags=("roman",), diff=1),
 
     Q("LOG-08", T, "MM5.3", r"Given that $5^{x} = 2$ and $2^{y} = 125$, find the value of $xy$.",
-      ["$3$", "$1$", "$5$", "$6$", r"$\log_5 2 \cdot \log_2 125$", "$2$"], "A",
+      ["$3$", "$1$", "$5$", "$6$", "$4$", "$2$"], "A",
       r"$5^{xy} = (5^x)^y = 2^y = 125 = 5^3$, so $xy = 3$.", diff=2),
 
     Q("LOG-09", T, "MM5.2", r"Find the value of $\dfrac{\log_5 27}{\log_5 3}$.",
-      ["$3$", "$9$", r"$\log_5 24$", r"$\log_5 9$", "$24$", r"$\dfrac{27}{3}$"], "A",
+      ["$3$", "$9$", r"$\log_5 24$", r"$\log_5 9$", "$24$", r"$\log_5 81$"], "A",
       r"$\log_5 27 = \log_5 3^3 = 3\log_5 3$, so the quotient is $3$.", diff=1),
 
     Q("LOG-10", T, "MM5.3", r"How many real solutions does the equation $4^{x} + 2^{x+1} - 8 = 0$ have?",
@@ -48,12 +48,12 @@ III. $\log_{10} x - \log_{10} y = \log_{10} x \div \log_{10} y$""", ROMAN3, "C",
       r"$y = 2^x$: $y^2 + 2y - 8 = (y + 4)(y - 2) = 0$. $y = -4$ is impossible, $y = 2$ gives $x = 1$. One solution.", diff=1),
 
     Q("LOG-11", T, "MM5.2", r"Solve $\log_2 x + \log_4 x = 6$. (You may use $\log_4 x = \dfrac{1}{2}\log_2 x$.)",
-      ["$x = 16$", "$x = 8$", "$x = 64$", "$x = 4$", "$x = 32$", "$x = 2^{6}$"], "A",
+      ["$x = 16$", "$x = 8$", "$x = 64$", "$x = 4$", "$x = 32$", "$x = 2$"], "A",
       r"$\frac32\log_2 x = 6 \Rightarrow \log_2 x = 4 \Rightarrow x = 16$.", diff=1),
 
-    Q("LOG-12", T, "MM5.1", r"The curve $y = a^{x}$ passes through $(2, 12)$ and $(4, 108)$. Find $a$.",
+    Q("LOG-12", T, "MM5.1", r"The curve $y = ka^{x}$, where $k$ and $a$ are positive constants, passes through $(2, 12)$ and $(4, 108)$. Find $a$.",
       ["$3$", "$2$", "$6$", "$9$", r"$\sqrt{12}$", "$4$"], "A",
-      r"$\frac{a^4}{a^2} = a^2 = \frac{108}{12} = 9$, so $a = 3$ (as $a > 0$).", diff=1),
+      r"$ka^2 = 12$ and $ka^4 = 108$. Dividing, $\frac{ka^4}{ka^2} = a^2 = \frac{108}{12} = 9$, so $a = 3$ (as $a > 0$).", diff=1),
 
     Q("LOG-13", T, "MM5.2", r"Given that $\log_{10} 2 = p$ and $\log_{10} 3 = q$, express $\log_{10} 0.75$ in terms of $p$ and $q$.",
       [r"$q - 2p$", r"$q + 2p$", r"$2p - q$", r"$q - p$", r"$\dfrac{q}{2p}$", r"$3q - 4p$"], "A",

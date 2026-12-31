@@ -88,10 +88,17 @@ def validate(questions):
         sys.exit(1)
 
 
+def keeps_order(q):
+    """Options with a natural order: I/II/III lists, line numbers, and the standard four-way
+    necessary/sufficient and statement/converse lists."""
+    return ("roman" in q.tags or q.options == ROMAN3 or q.options[0] in
+            ("I", "P is necessary and sufficient for Q.", "The statement is true and its converse is true."))
+
+
 def shuffle_options(q):
-    """Deterministic per-question shuffle so correct letters are spread over A-H. Roman-numeral
-    and 'fixed' questions keep their order; options like 'none of these' stay at the end."""
-    if "roman" in q.tags or "fixed" in q.tags or q.options == ROMAN3:
+    """Deterministic per-question shuffle so correct letters are spread over A-H. Questions whose
+    options have a natural order keep it; options like 'none of these' stay at the end."""
+    if keeps_order(q):
         return
     rng = random.Random("shuffle-" + q.id)
     pairs = list(zip(q.letters, q.options))

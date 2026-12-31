@@ -9,7 +9,7 @@ TF = ["The statement is true and its converse is true.", "The statement is true 
 QUESTIONS = [
     Q("LGC-01", T, "Arg1", r"Consider the statement: **if $n$ is a multiple of $6$, then $n$ is a multiple of $3$.** Which of the following is its contrapositive?",
       [r"If $n$ is not a multiple of $3$, then $n$ is not a multiple of $6$.", r"If $n$ is a multiple of $3$, then $n$ is a multiple of $6$.", r"If $n$ is not a multiple of $6$, then $n$ is not a multiple of $3$.", r"$n$ is a multiple of $6$ if and only if $n$ is a multiple of $3$.", r"If $n$ is a multiple of $3$, then $n$ is not a multiple of $6$."], "A",
-      r"The contrapositive of 'if $A$ then $B$' is 'if not $B$ then not $A$'. It is logically equivalent to the original; B is the converse and C is the inverse.", diff=1, tags=("fixed",)),
+      r"The contrapositive of 'if $A$ then $B$' is 'if not $B$ then not $A$'. It is logically equivalent to the original. 'If $n$ is a multiple of $3$, then $n$ is a multiple of $6$' is the converse, and 'if not a multiple of $6$, then not a multiple of $3$' is the inverse.", diff=1, tags=("fixed",)),
 
     Q("LGC-02", T, "Arg2", r"Let $P$ be the statement '$x > 2$' and $Q$ the statement '$x^2 > 4$', where $x$ is a real number. Which one of the following is true?", NS, "C",
       r"$x > 2 \Rightarrow x^2 > 4$, so $P$ is sufficient for $Q$. But $x = -3$ gives $x^2 > 4$ without $x > 2$, so $P$ is not necessary.", diff=1, tags=("fixed",)),

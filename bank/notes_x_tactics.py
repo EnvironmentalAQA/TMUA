@@ -10,7 +10,7 @@ def T(body, traps=(), worked=()):
 
 NOTES = {
 "indices-surds": T(r"""- Typical stems: "Which of the following is equal to…", "How many real solutions…", "Which is the largest…". Answers are usually exact surds or simple powers.
-- Compare sizes by putting everything over a common power: to compare $2^{30}$, $3^{20}$, $5^{12}$, write them as $(2^5)^6=32^6$, $(3^{10/3})^6$… or better, as $(2^3)^{10}=8^{10}$, $(3^2)^{10}=9^{10}$, so $3^{20}>2^{30}$.
+- Compare sizes by writing both with a common index: $2^{30}=(2^3)^{10}=8^{10}$ and $3^{20}=(3^2)^{10}=9^{10}$, so $3^{20}>2^{30}$; $2^{30}=(2^5)^6=32^6$ and $5^{12}=(5^2)^6=25^6$, so $2^{30}>5^{12}$.
 - For 'how many solutions' of an exponential equation, substitute $y=a^x$ and count only the positive roots in $y$.
 - Check an option quickly with a simple value (e.g. $x=1$ or $x=0$) to eliminate wrong expressions.""",
     [r"$\sqrt{(1-\sqrt2)^2}=\sqrt2-1$, not $1-\sqrt2$: the square root is never negative.",

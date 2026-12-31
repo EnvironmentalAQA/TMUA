@@ -242,13 +242,13 @@ SOLUTIONS = {
          r"The grouping is exact - no term is used twice or left out."),
         (r"II: terms $1$-$5$ sum to a negative number, so at least one of them is negative (five non-negative terms could not). **True.**",
          r"A sum is negative only if some summand is."),
-        (r"III: terms $1$-$3$ sum to a positive number, so at least one is positive. **True.**",
+        (r"III: terms $1$-$7$ sum to a positive number, so at least one is positive. **True.**",
          r"Same argument the other way round."),
         (r"So all three.",
-         r"Match to the list. (Such sequences do exist for $10$ terms - the conditions become contradictory only for longer sequences.)"),
+         r"Match to the list. (Such a sequence does exist: $-5, 7, -5, 7, -5, -5, 7, -5, 7, -5$.)"),
     ],
     pitfalls=[r"Trying to construct an explicit sequence; the claims follow from the block structure alone.",
-              r"Thinking the sum of all ten is ambiguous because $10$ is not a multiple of $3$ - use the blocks of five, which do fit."],
+              r"Thinking the sum of all ten is ambiguous because $10$ is not a multiple of $7$ - use the blocks of five, which do fit."],
     takeaway=r"Partition the sequence into blocks the hypotheses control; a negative sum forces a negative term, a positive sum a positive one."),
 
 "RSN-16": Sol(

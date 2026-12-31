@@ -106,7 +106,7 @@ SOLUTIONS = {
     takeaway=r"SSA data: with $b\sin A < a < b$ there are two triangles; with $a \geq b$ exactly one; with $a < b\sin A$ none."),
 
 "TRI-08": Sol(
-    idea=r"Two sector facts, two unknowns. Eliminate $\theta$ by substitution and solve the resulting quadratic in $r$.",
+    idea=r"Two sector facts, two unknowns. Eliminate $\theta$ by substitution, solve the resulting quadratic in $r$, then check that each root gives a possible angle.",
     steps=[
         (r"Perimeter of a sector $=$ two radii $+$ arc: $2r + r\theta = 20$.",
          r"Students often forget the two straight edges - the perimeter is not just the arc."),
@@ -115,11 +115,13 @@ SOLUTIONS = {
         (r"Area: $\frac12 r^2\theta = \frac12 r(r\theta) = \frac12 r(20 - 2r) = 16$.",
          r"Writing $r^2\theta$ as $r \times (r\theta)$ lets you substitute directly - no need to find $\theta$."),
         (r"Simplify and solve: $10r - r^2 = 16 \Rightarrow r^2 - 10r + 16 = 0 \Rightarrow (r-2)(r-8) = 0$, so $r = 2$ or $8$.",
-         r"Both are geometrically valid: $r = 2$ gives $\theta = 8$ radians... which exceeds $2\pi$, but the question asks only for the values of $r$ from the equations."),
+         r"These are only candidates: the angle has not been checked yet."),
+        (r"Find $\theta$ for each from $r\theta = 20 - 2r$: $r = 8$ gives $\theta = \frac48 = \frac12$ ✓; $r = 2$ gives $\theta = \frac{16}{2} = 8$, which is impossible. So $r = 8$ only.",
+         r"A sector's angle cannot exceed a full turn, $2\pi \approx 6.28$ radians."),
     ],
     pitfalls=[r"Using perimeter $= r\theta$ alone, which gives a different quadratic.",
-              r"Finding only one root of the quadratic."],
-    takeaway=r"Substitute the product $r\theta$ as a block; sector perimeter is $2r + r\theta$."),
+              r"Stopping at $r = 2$ or $8$ without checking the angle - $\theta = 8$ radians is more than a full circle."],
+    takeaway=r"Substitute the product $r\theta$ as a block; sector perimeter is $2r + r\theta$, and every root must give $0 < \theta < 2\pi$."),
 
 "TRI-09": Sol(
     idea=r"Cosine rule with a negative cosine. The only difficulty is handling the double negative.",

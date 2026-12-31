@@ -35,10 +35,10 @@ Which is the correct order?""",
     Q("PRF-05", T, "Prf3", r"The sums $1$, $1 + 3$, $1 + 3 + 5$, $1 + 3 + 5 + 7$ are $1, 4, 9, 16$. A student conjectures that the sum of the first $n$ odd numbers is $n^2$. Which of the following is a valid justification?",
       [r"The odd numbers form an arithmetic series with first term $1$ and difference $2$, so the sum of $n$ terms is $\frac n2(2 + 2(n - 1)) = n^2$.",
        r"The pattern $1, 4, 9, 16$ continues with $25$, so the conjecture is true.",
-       r"Each odd number is one more than an even number, and the even numbers sum to $n(n-1)$... so the total is $n^2$ since there are $n$ of them: $n(n - 1) + n = n^2$.",
+       r"Each odd number is one more than an even number, and there are $n$ of them, so the total must be $n \times n = n^2$.",
        r"The conjecture is true because $n^2$ is always odd when $n$ is odd.",
        r"Four cases have been checked, which is enough for a pattern."], "A",
-      r"The arithmetic-series argument applies $S_n = \frac n2(2a + (n-1)d)$ to every $n$ and simplifies to $n^2$. (The even-numbers argument also reaches a correct total, but extending the pattern to $25$, the remark about $n^2$ being odd, and 'four cases is enough' are not justifications at all.)", diff=2),
+      r"The arithmetic-series argument applies $S_n = \frac n2(2a + (n-1)d)$ to every $n$ and simplifies to $n^2$. 'One more than an even number, $n$ of them' never adds anything up, so it does not give the total; extending the pattern to $25$, the remark about $n^2$ being odd, and 'four cases is enough' are not justifications either.", diff=2),
 
     Q("PRF-06", T, "Prf1", r"""Which of the following statements can be disproved by a single counterexample?
 

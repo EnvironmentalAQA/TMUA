@@ -86,7 +86,7 @@ NOTES = {
         {"h": "Mappings and common functions (MM1.7)", "body": r"""- Many-to-one: $x^2$, $|x|$, $\sin x$ (a horizontal line can cut the graph more than once). One-to-one: $x^3$, $2^x$, $\log x$, $x^3 + x$.
 - $f(x) = \sqrt x$ is defined for $x \geq 0$ and always non-negative; $f(x) = |x|$ is $x$ for $x \geq 0$ and $-x$ for $x < 0$.
 - Composition: $f(g(x))$ means apply $g$ first. $f(g(x))$ and $g(f(x))$ are usually different.
-- $\sqrt{x^2} = |x|$, so $\sqrt{g(x)}$ with $g(x) = x^2 + 3$ ... care: $\sqrt{x^2} = x$ only when $x \geq 0$."""},
+- $\sqrt{x^2} = |x|$ for every real $x$; it equals $x$ only when $x \geq 0$."""},
         {"h": "Transformations (MM8.2-MM8.4)", "body": r"""- $y = f(x) + a$: translate $a$ up. $y = f(x + a)$: translate $a$ to the **left**. $y = af(x)$: stretch vertically by $a$. $y = f(ax)$: stretch horizontally by factor $\frac1a$ (squash if $a > 1$).
 - $y = -f(x)$ reflects in the $x$-axis; $y = f(-x)$ reflects in the $y$-axis.
 - Order matters for combinations: $y = 2f(x - 3)$ is 'translate then stretch'; $y = f(2x - 2) = f(2(x - 1))$ is 'stretch by $\frac12$ then translate $1$ right'.
@@ -96,7 +96,7 @@ NOTES = {
     ],
     "key": [r"$f(x + a)$: left by $a$", r"$f(ax)$: horizontal factor $1/a$", r"$af(x)$: vertical factor $a$", r"$f(-x)$: reflect in $y$-axis", r"$\sqrt{x^2} = |x|$"],
     "traps": [r"$f(x + 3)$ moves the graph to the left, not the right.",
-              r"For $y = f(2x + 6)$ factorise first: $f(2(x + 3))$ - translate 3 left, then squash by $\frac12$ (or squash then translate 3 left if you translate by 6 first - do not mix the orders).",
+              r"For $y = f(2x + 6)$ factorise first: $f(2(x + 3))$ - squash by $\frac12$, then translate $3$ left. The other order also works, but the shift is then $6$ left before the squash.",
               r"Two transformations that look different can give the same graph (e.g. reflecting $x^2$ in the $y$-axis does nothing)."],
     "worked": [{"q": r"The maximum of $y = f(x)$ is at $(3, 8)$. Where is the maximum of $y = f(x - a) + b$?", "a": r"At $(3 + a, 8 + b)$: the translation moves every point by $a$ right and $b$ up."}],
 },
@@ -196,7 +196,7 @@ NOTES = {
     "traps": [r"$\cos 120^\circ = -\frac12$: the cosine rule with an obtuse angle **adds** the last term.",
               r"Sector formulas need radians; convert first.",
               r"An area of $10\sqrt3$ with $\sin P = \frac{\sqrt3}{2}$ gives $P = 60^\circ$ or $120^\circ$ - read whether the angle is obtuse."],
-    "worked": [{"q": r"Sector: perimeter $20$, area $16$. Find $r$.", "a": r"$r\theta = 20 - 2r$ and $\frac12 r(20 - 2r) = 16$, so $r^2 - 10r + 16 = 0$: $r = 2$ or $8$."}],
+    "worked": [{"q": r"Sector: perimeter $20$, area $16$. Find $r$.", "a": r"$r\theta = 20 - 2r$ and $\frac12 r(20 - 2r) = 16$, so $r^2 - 10r + 16 = 0$: $r = 2$ or $8$. But $r = 2$ would need $\theta = 8 > 2\pi$, so $r = 8$ (with $\theta = \frac12$)."}],
 },
 "trig-functions": {
     "summary": r"Know the exact values, the shapes and symmetries of the three graphs, and the two identities $\tan\theta = \frac{\sin\theta}{\cos\theta}$ and $\sin^2\theta + \cos^2\theta = 1$. Most equation questions ask 'how many solutions' - a sketch of the graph in the given interval is faster and safer than listing them all.",

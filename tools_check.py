@@ -17,6 +17,7 @@ for p in glob.glob(os.path.join(ROOT, "bank", "*.py")):
 
 from gen import mathtex
 from bank.topics import ALL_SLUGS
+from build import keeps_order
 
 # "A is general and correct", "B checks cases", "... but D and E are not" - a bare option letter used as a
 # noun. Deliberately narrow: it must be followed by a verb or conjunction that only fits an option.
@@ -24,10 +25,12 @@ OPTION_LETTER = re.compile(
     r"(?:\A|(?<=[.;] )|(?<=, )|(?<=\bbut )|(?<=\band )|(?<=\bor ))"          # starts a clause ...
     r"([A-H])"                                                                # ... a bare capital ...
     r"(?= (?:is|are|was|were|checks?|handles?|covers?|gives?|uses?|only|assumes?"
-    r"|proves?|does|fails?|works?)\b|[,;]? and [A-H]\b)")                     # ... used as a noun
+    r"|proves?|does|fails?|works?)\b|[,;]? and [A-H]\b)"                      # ... used as a noun
+    r"|\b[Oo]ptions? ([A-H])\b|\bSo ([A-H])\.|\b[Ii]n ([A-H])(?:, [A-H])+\b")  # "option E", "So D.", "In B, D, E"
 
 only = sys.argv[1:]
 seen = {}
+full_text, shuffled = {}, set()
 errs = 0
 total = 0
 for p in sorted(glob.glob(os.path.join(ROOT, "bank", "*.py"))):
@@ -45,6 +48,7 @@ for p in sorted(glob.glob(os.path.join(ROOT, "bank", "*.py"))):
         continue
     for sid, sol in getattr(mod, "SOLUTIONS", {}).items():
         bad = []
+        full_text[sid] = " ".join([sol.idea, sol.takeaway] + [x for pair in sol.steps for x in pair] + list(sol.pitfalls))
         fields = [sol.idea, sol.takeaway] + [x for pair in sol.steps for x in pair] + list(sol.pitfalls)
         for f in fields:
             try:
@@ -86,8 +90,9 @@ for p in sorted(glob.glob(os.path.join(ROOT, "bank", "*.py"))):
         if "Hmm" in q.solution or "Answer " in q.solution or "re-read" in q.solution.lower():
             problems.append("solution contains working-out chatter")
         # Options are shuffled at build time, so a solution must describe an option, not name its letter.
-        if not ({"roman", "fixed"} & set(q.tags)):
-            named = sorted(set(OPTION_LETTER.findall(q.solution)))
+        if not keeps_order(q):
+            shuffled.add(q.id)
+            named = sorted({"".join(m) for m in OPTION_LETTER.findall(q.solution)})
             if named:
                 problems.append("solution names option letter(s) " + ", ".join(named)
                                 + " but the options are shuffled - describe the option instead")
@@ -95,4 +100,9 @@ for p in sorted(glob.glob(os.path.join(ROOT, "bank", "*.py"))):
             errs += 1
             print(f"{q.id}: " + "; ".join(problems))
     print(f"{name}: {len(qs)} questions")
+for sid in sorted(shuffled & set(full_text)):
+    named = sorted({"".join(m) for m in OPTION_LETTER.findall(full_text[sid])})
+    if named:
+        errs += 1
+        print(f"{sid} (solution): names option letter(s) {', '.join(named)} but the options are shuffled")
 print(f"{total} questions, {errs} problems")

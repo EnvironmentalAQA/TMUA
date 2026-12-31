@@ -98,7 +98,7 @@ SOLUTIONS = {
     steps=[
         (r"I: $\log(x+y)$ has no expansion. Test $x = y = 1$: $\log 2 \approx 0.30$ but $\log 1 + \log 1 = 0$. **False.**",
          r"The product law is $\log(xy) = \log x + \log y$; the sum inside is a different animal entirely."),
-        (r"II: $\log(xy)^2 = 2\log(xy) = 2(\log x + \log y) = 2\log x + 2\log y$. **True.**",
+        (r"II: $\log\left((xy)^2\right) = 2\log(xy) = 2(\log x + \log y) = 2\log x + 2\log y$. **True.**",
          r"Power law first, then product law - both applied correctly."),
         (r"III: $\log x - \log y = \log\frac xy$, which is not the same as $\frac{\log x}{\log y}$. Test $x = 100$, $y = 10$: left $= 1$, right $= \frac21 = 2$. **False.**",
          r"Difference of logs is the log of a quotient, not the quotient of logs."),
@@ -165,19 +165,19 @@ SOLUTIONS = {
         (r"Convert: $x = 2^4 = 16$.",
          r"$\log_2 x = 4$ means $x = 2^4$."),
     ],
-    pitfalls=[r"Solving $\log_2 x = 6$ and answering $64$ - which is offered (twice, as $64$ and $2^6$).",
+    pitfalls=[r"Solving $\log_2 x = 6$ and answering $64$ - which is offered.",
               r"Adding the bases or the arguments instead of using the relation."],
     takeaway=r"Get every logarithm to the same base first; then it is ordinary algebra in that one quantity."),
 
 "LOG-12": Sol(
-    idea=r"Two points on an exponential curve. Dividing eliminates any constant and isolates a power of $a$.",
+    idea=r"Two points on an exponential curve. Dividing eliminates the constant $k$ and isolates a power of $a$.",
     steps=[
-        (r"Write both facts: $a^2 = 12$ and $a^4 = 108$.",
-         r"Substitute each point into $y = a^x$."),
-        (r"Divide: $\dfrac{a^4}{a^2} = a^2 = \dfrac{108}{12} = 9$.",
-         r"Dividing subtracts indices, giving a single power of $a$ - the standard move with two points."),
+        (r"Write both facts: $ka^2 = 12$ and $ka^4 = 108$.",
+         r"Substitute each point into $y = ka^x$."),
+        (r"Divide: $\dfrac{ka^4}{ka^2} = a^2 = \dfrac{108}{12} = 9$.",
+         r"The $k$ cancels and the indices subtract, giving a single power of $a$ - the standard move with two points."),
         (r"Solve: $a = 3$ (bases of exponentials are positive).",
-         r"Reject $a = -3$: $y = a^x$ requires $a > 0$."),
+         r"Reject $a = -3$: the question says $a > 0$. (Then $9k = 12$ gives $k = \frac43$.)"),
     ],
     pitfalls=[r"Answering $9$ - that is $a^2$, not $a$.",
               r"Subtracting the $y$-values instead of dividing."],
@@ -291,8 +291,8 @@ SOLUTIONS = {
         (r"Solve: $t = \dfrac{5}{\log_{10}2}$ (about $16.6$ hours).",
          r"Multiply both sides by $-\frac{5}{\log_{10}2}$."),
     ],
-    pitfalls=[r"Answering $5\log_{10}2$ - the reciprocal, which would be under a second.",
-              r"Sanity check: the quantity halves in $5$ h and $\frac1{10} < \frac18$, so $t$ must exceed $15$ h; $5\log_{10}2 \approx 1.5$ is obviously wrong."],
+    pitfalls=[r"Multiplying instead of dividing by $\log_{10}2$ and answering $5\log_{10}2$, which is only about $1.5$ hours.",
+              r"Sanity check: the quantity halves in $5$ h and $\frac1{10} < \frac18$, so $t$ must exceed $15$ h."],
     takeaway=r"Set up the multiplier, take logs, and sanity-check the size of the answer against a couple of half-lives."),
 
 }

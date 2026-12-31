@@ -147,7 +147,7 @@ SOLUTIONS = {
         (r"After $n$ years the original has been multiplied $n$ times: $2000 \times 1.05^n$.",
          r"Repeated multiplication gives a power."),
     ],
-    pitfalls=[r"Choosing $2000 + 100n$ or $2000(1 + 0.05n)$ - those are **simple** interest.",
+    pitfalls=[r"Choosing $2000 + 100n$, which is the same as $2000(1 + 0.05n)$ - that is **simple** interest.",
               r"Choosing $2000 \times 0.05^n$, which would shrink the investment to almost nothing."],
     takeaway=r"Compound: $P(1+r)^n$. Simple: $P(1 + rn)$. The word 'compound' means the multiplier repeats."),
 

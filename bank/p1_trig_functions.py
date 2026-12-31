@@ -40,7 +40,7 @@ III. It has period $\pi$.""", ROMAN3, "E",
       r"$x - \frac\pi6 = \frac{2\pi}{3}$ gives $x = \frac{5\pi}{6}$ (the other solution $x - \frac\pi6 = \frac{4\pi}{3}$ gives $\frac{3\pi}{2}$, larger).", diff=1),
 
     Q("TRG-09", T, "MM4.5", r"Simplify $\dfrac{1 - \cos^2\theta}{\cos\theta \tan\theta}$ for values of $\theta$ where the expression is defined.",
-      [r"$\sin\theta$", r"$\cos\theta$", r"$\tan\theta$", r"$\sin^2\theta$", r"$1$", r"$\dfrac{\sin\theta}{\cos\theta}$"], "A",
+      [r"$\sin\theta$", r"$\cos\theta$", r"$\tan\theta$", r"$\sin^2\theta$", r"$1$", r"$\dfrac{1}{\cos\theta}$"], "A",
       r"$\cos\theta\tan\theta = \sin\theta$, and $1 - \cos^2\theta = \sin^2\theta$. So the expression is $\sin\theta$.", diff=1),
 
     Q("TRG-10", T, "MM4.6", r"How many solutions does the equation $\sin x = \dfrac{x}{10}$ have?",

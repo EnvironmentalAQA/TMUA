@@ -81,7 +81,7 @@ SOLUTIONS = {
     ],
     pitfalls=[r"Accepting 'four cases have been checked' - the whole point of this topic is that it is not enough.",
               r"Accepting '$n^2$ is odd when $n$ is odd' - a true but completely irrelevant statement.",
-              r"Being drawn to the even-numbers argument; its calculation happens to work out, but it is presented with an unjustified aside, whereas the series argument is clean and standard."],
+              r"Being drawn to 'one more than an even number, and there are $n$ of them': it says nothing about the sum of those even numbers, so the jump to $n^2$ is unsupported. (Completed properly, with $0 + 2 + \cdots + (2n - 2) = n(n-1)$, it would work.)"],
     takeaway=r"A justification must apply to every $n$; extending a pattern one more term never does."),
 
 "PRF-06": Sol(
